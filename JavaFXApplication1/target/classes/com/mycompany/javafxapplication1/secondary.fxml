@@ -12,7 +12,7 @@
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="407.0" prefWidth="451.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.javafxapplication1.SecondaryController">
    <children>
-      <Button alignment="CENTER" contentDisplay="CENTER" layoutX="120.0" layoutY="89.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="211.0" text="Edit your Profile" textOverrun="WORD_ELLIPSIS" />
+      <Button alignment="CENTER" contentDisplay="CENTER" layoutX="120.0" layoutY="89.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="211.0" text="Edit your Profile" textOverrun="WORD_ELLIPSIS" onAction="#openEditProfile"/>
       <Button alignment="CENTER" contentDisplay="CENTER" layoutX="120.0" layoutY="169.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="211.0" text="File Management" textOverrun="WORD_ELLIPSIS" />
       <Button alignment="CENTER" contentDisplay="CENTER" layoutX="120.0" layoutY="241.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="211.0" text="Terminal Emulator" textOverrun="WORD_ELLIPSIS" onAction="#openTerminal" />
       <Label alignment="CENTER" contentDisplay="CENTER" layoutX="142.0" layoutY="48.0" text="Welcome to YourCloud" />

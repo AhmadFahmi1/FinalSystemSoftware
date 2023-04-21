@@ -1,16 +1,11 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/javafx/FXMLController.java to edit this template
- */
 package com.mycompany.javafxapplication1;
 
-import java.io.File;
-import java.io.IOException;
 import java.util.Optional;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
-import javafx.scene.Group;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Alert;
@@ -18,22 +13,11 @@ import javafx.scene.control.Button;
 import javafx.scene.control.ButtonType;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
-import javafx.scene.layout.VBox;
-import javafx.scene.paint.Color;
 import javafx.scene.text.Text;
-import javafx.stage.FileChooser;
 import javafx.stage.Stage;
 
-/**
- * FXML Controller class
- *
- * @author ntu-user
- */
 public class RegisterController {
 
-    /**
-     * Initializes the controller class.
-     */
     @FXML
     private Button registerBtn;
 
@@ -48,25 +32,35 @@ public class RegisterController {
 
     @FXML
     private TextField userTextField;
-    
+
     @FXML
     private Text fileText;
-    
+
     @FXML
     private Button selectBtn;
-    
-    @FXML
-   
 
-    private void dialogue(String headerMsg, String contentMsg) {
-        Stage secondaryStage = new Stage();
-        Group root = new Group();
-        Scene scene = new Scene(root, 300, 300, Color.DARKGRAY);
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
-        alert.setTitle("Confirmation Dialog");
-        alert.setHeaderText(headerMsg);
-        alert.setContentText(contentMsg);
-        Optional<ButtonType> result = alert.showAndWait();
+    private boolean isPasswordValid(String password) {
+        if (password.length() < 8) {
+            return false;
+        }
+
+        Pattern upperCasePattern = Pattern.compile("[A-Z]");
+        Pattern lowerCasePattern = Pattern.compile("[a-z]");
+        Pattern symbolPattern = Pattern.compile("[^a-zA-Z0-9]");
+
+        Matcher hasUpperCase = upperCasePattern.matcher(password);
+        Matcher hasLowerCase = lowerCasePattern.matcher(password);
+        Matcher hasSymbol = symbolPattern.matcher(password);
+
+        return hasUpperCase.find() && hasLowerCase.find() && hasSymbol.find();
+    }
+
+    private void displayAlert(Alert.AlertType type, String title, String header, String content) {
+        Alert alert = new Alert(type);
+        alert.setTitle(title);
+        alert.setHeaderText(header);
+        alert.setContentText(content);
+        alert.showAndWait();
     }
 
     @FXML
@@ -76,19 +70,28 @@ public class RegisterController {
         try {
             FXMLLoader loader = new FXMLLoader();
             DB myObj = new DB();
+
+            if (!isPasswordValid(passPasswordField.getText())) {
+                displayAlert(Alert.AlertType.WARNING, "Invalid Password", "Password requirements not met",
+                        "The password must be at least 8 characters long, contain at least 1 uppercase letter, 1 lowercase letter, and 1 symbol.");
+                return;
+            }
+
             if (passPasswordField.getText().equals(rePassPasswordField.getText())) {
                 myObj.addDataToDB(userTextField.getText(), passPasswordField.getText());
-                dialogue("Adding information to the database", "Successful!");
+                displayAlert(Alert.AlertType.INFORMATION, "Registration Successful", "Adding information to the database",
+                        "User registration was successful!");
                 String[] credentials = {userTextField.getText(), passPasswordField.getText()};
                 loader.setLocation(getClass().getResource("secondary.fxml"));
                 Parent root = loader.load();
-                Scene scene = new Scene(root, 640, 480);
+                Scene scene = new Scene(root);
                 secondaryStage.setScene(scene);
                 SecondaryController controller = loader.getController();
                 secondaryStage.setTitle("Main Menu");
-//                controller.initialise(credentials);
-                
+
             } else {
+                displayAlert(Alert.AlertType.WARNING, "Passwords Mismatch", "Passwords do not match",
+                        "Please make sure both password fields have the same value.");
                 loader.setLocation(getClass().getResource("register.fxml"));
                 Parent root = loader.load();
                 Scene scene = new Scene(root, 640, 480);
@@ -111,7 +114,7 @@ public class RegisterController {
             FXMLLoader loader = new FXMLLoader();
             loader.setLocation(getClass().getResource("primary.fxml"));
             Parent root = loader.load();
-            Scene scene = new Scene(root, 640, 480);
+            Scene scene = new Scene(root);
             secondaryStage.setScene(scene);
             secondaryStage.setTitle("Login");
             secondaryStage.show();

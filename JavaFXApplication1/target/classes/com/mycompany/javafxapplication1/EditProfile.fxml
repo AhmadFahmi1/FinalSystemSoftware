@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.javafxapplication1.EditProfileController">
+   <children>
+      <VBox alignment="TOP_CENTER" layoutX="109.0" layoutY="32.0" prefHeight="314.0" prefWidth="382.0" spacing="10.0">
+         <children>
+            <Label text="Edit Profile" />
+            <Label text="Username:" />
+            <TextField fx:id="usernameField" />
+            <Label text="New Password:" />
+            <PasswordField fx:id="newPasswordField" />
+            <Label text="Confirm New Password:" />
+            <PasswordField fx:id="confirmNewPasswordField" />
+            <HBox alignment="CENTER" spacing="10.0">
+               <children>
+                  <Button fx:id="saveButton" mnemonicParsing="false" onAction="#handleSaveButton" text="Save Changes" />
+                  <Button fx:id="deleteButton" mnemonicParsing="false" onAction="#handleDeleteButton" text="Delete Account" />
+               </children>
+            </HBox>
+            <Button fx:id="backButton" mnemonicParsing="false" onAction="#handleBackButton" text="Back" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

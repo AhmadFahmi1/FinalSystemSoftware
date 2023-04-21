@@ -48,4 +48,17 @@ public class SecondaryController {
         stage.setScene(scene);
         stage.show();
     }
+    
+    
+    @FXML
+    public void openEditProfile() throws IOException {
+        // Load the TerminalEmulator.fxml file
+        Parent root = FXMLLoader.load(getClass().getResource("EditProfile.fxml"));
+        Scene scene = new Scene(root);
+
+        // Create a new stage and set the scene
+        Stage stage = new Stage();
+        stage.setScene(scene);
+        stage.show();
+    }
 }

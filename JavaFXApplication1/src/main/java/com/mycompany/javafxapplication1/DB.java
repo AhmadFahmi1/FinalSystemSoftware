@@ -67,7 +67,8 @@ public class DB {
             e.printStackTrace();
         }
     }
-        
+    
+
     /**
      * @brief create a new table
      * @param tableName name of type String
@@ -95,32 +96,7 @@ public class DB {
         }
     }
 
-    /**
-     * @brief delete table
-     * @param tableName of type String
-     */
-//    public void delTable(String tableName) throws ClassNotFoundException {
-//        try {
-//            // create a database connection
-//            Class.forName("org.sqlite.JDBC");
-//            connection = DriverManager.getConnection(fileName);
-//            var statement = connection.createStatement();
-//            statement.setQueryTimeout(timeout);
-//            statement.executeUpdate("drop table if exists " + tableName);
-//        } catch (SQLException ex) {
-//            Logger.getLogger(DB.class.getName()).log(Level.SEVERE, null, ex);
-//        } finally {
-//            try {
-//                if (connection != null) {
-//                    connection.close();
-//                }
-//            } catch (SQLException e) {
-//                // connection close failed.
-//                System.err.println(e.getMessage());
-//            }
-//        }
-//    }
-
+ 
     /**
      * @brief add data to the database method
      * @param user name of type String
@@ -277,32 +253,4 @@ public class DB {
 
     }
 
-//    public static void main(String[] args) throws InvalidKeySpecException {
-//        DB myObj = new DB();
-//        myObj.log("-------- Simple Tutorial on how to make JDBC connection to SQLite DB ------------");
-//        myObj.log("\n---------- Drop table ----------");
-//        myObj.delTable(myObj.getTableName());
-//        myObj.log("\n---------- Create table ----------");
-//        myObj.createTable(myObj.getTableName());
-//        myObj.log("\n---------- Adding Users ----------");
-//        myObj.addDataToDB("ntu-user", "12z34");
-//        myObj.addDataToDB("ntu-user2", "12yx4");
-//        myObj.addDataToDB("ntu-user3", "a1234");
-//        myObj.log("\n---------- get Data from the Table ----------");
-//        myObj.getDataFromTable(myObj.getTableName());
-//        myObj.log("\n---------- Validate users ----------");
-//        String[] users = new String[]{"ntu-user", "ntu-user", "ntu-user1"};
-//        String[] passwords = new String[]{"12z34", "1235", "1234"};
-//        String[] messages = new String[]{"VALID user and password",
-//            "VALID user and INVALID password", "INVALID user and VALID password"};
-//
-//        for (int i = 0; i < 3; i++) {
-//            System.out.println("Testing " + messages[i]);
-//            if (myObj.validateUser(users[i], passwords[i], myObj.getTableName())) {
-//                myObj.log("++++++++++VALID credentials!++++++++++++");
-//            } else {
-//                myObj.log("----------INVALID credentials!----------");
-//            }
-//        }
-//    }
 }
