@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.javafxapplication1.FileHandlingController">
+   <children>
+       
+           <ListView fx:id="fileListView" />
+       
+       
+           <Button fx:id="uploadFileButton" layoutX="14.0" layoutY="361.0" onAction="#uploadFile" text="Upload File" />
+           <Button fx:id="downloadFileButton" layoutX="124.0" layoutY="361.0" onAction="#downloadFile" text="Download File" />
+   </children>
+    
+</AnchorPane>

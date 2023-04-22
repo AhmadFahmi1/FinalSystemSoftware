@@ -74,6 +74,9 @@
         </executions>
         <configuration>
           <mainClass>com.mycompany.javafxapplication1.App</mainClass>
+          <vmArgs>
+            <arg>-Xmx2g</arg>
+          </vmArgs>
         </configuration>
       </plugin>
     </plugins>
