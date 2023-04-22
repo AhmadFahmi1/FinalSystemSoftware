@@ -1,6 +1,6 @@
 com/mycompany/javafxapplication1/RegisterController.class
+com/mycompany/javafxapplication1/UserID.class
 com/mycompany/javafxapplication1/TerminalEmulatorController.class
-com/mycompany/javafxapplication1/FileHandlingController$1.class
 module-info.class
 com/mycompany/javafxapplication1/PrimaryController.class
 com/mycompany/javafxapplication1/App.class
@@ -9,4 +9,3 @@ com/mycompany/javafxapplication1/DB.class
 com/mycompany/javafxapplication1/User.class
 com/mycompany/javafxapplication1/SecondaryController.class
 com/mycompany/javafxapplication1/EditProfileController.class
-com/mycompany/javafxapplication1/FileHandlingController$1$1.class
