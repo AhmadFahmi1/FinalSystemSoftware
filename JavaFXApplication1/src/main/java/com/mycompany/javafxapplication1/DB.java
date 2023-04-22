@@ -177,11 +177,13 @@ public class DB {
             connection = DriverManager.getConnection(fileName);
             var statement = connection.createStatement();
             statement.setQueryTimeout(timeout);
-            ResultSet rs = statement.executeQuery("select name, password from " + this.dataBaseTableName);
+            ResultSet rs = statement.executeQuery("select id, name, password from " + this.dataBaseTableName);
             String inPass = generateSecurePassword(pass);
             // Let's iterate through the java ResultSet
             while (rs.next()) {
                 if (user.equals(rs.getString("name")) && rs.getString("password").equals(inPass)) {
+                    int id = rs.getInt("id");
+                    UserID.getInstance().setLoggedInID(id);
                     flag = true;
                     break;
                 }
