@@ -1,3 +1,9 @@
+/**
+ * @file PrimaryController.java
+ *
+ * This file contains the PrimaryController class, which is the controller for the primary scene of the JavaFX application.
+ */
+
 package com.mycompany.javafxapplication1;
 
 import java.io.IOException;
@@ -17,17 +23,27 @@ import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.scene.paint.Color;
 
+/**
+ * The PrimaryController class is the controller for the primary scene of the JavaFX application.
+ */
 public class PrimaryController {
 
     @FXML
-    private Button registerBtn;
+    private Button registerBtn; /**< The register button. */
 
     @FXML
-    private TextField userTextField;
+    private TextField userTextField; /**< The user text field. */
 
     @FXML
-    private PasswordField passPasswordField;
+    private PasswordField passPasswordField; /**< The password field. */
+    
 
+
+    /**
+     * This method handles the click event of the register button.
+     *
+     * @param event The event object.
+     */
     @FXML
     private void registerBtnHandler(ActionEvent event) {
         Stage secondaryStage = new Stage();
@@ -46,7 +62,13 @@ public class PrimaryController {
             e.printStackTrace();
         }
     }
-    
+
+    /**
+     * This method displays a confirmation dialog with the specified header and content messages.
+     *
+     * @param headerMsg The header message.
+     * @param contentMsg The content message.
+     */
     private void dialogue(String headerMsg, String contentMsg) {
         Stage secondaryStage = new Stage();
         Group root = new Group();
@@ -60,12 +82,16 @@ public class PrimaryController {
         Optional<ButtonType> result = alert.showAndWait();
     }
 
+    /**
+     * This method switches to the secondary scene when the login button is clicked.
+     */
     @FXML
     private void switchToSecondary() {
     try {
         DB myObj = new DB();
         String[] credentials = {userTextField.getText(), passPasswordField.getText()};
         if(myObj.validateUser(userTextField.getText(), passPasswordField.getText())) {
+            
             FXMLLoader loader = new FXMLLoader(getClass().getResource("secondary.fxml"));
             Parent root = loader.load();
             Stage secondaryStage = new Stage();

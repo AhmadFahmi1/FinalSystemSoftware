@@ -1,0 +1,257 @@
+\hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB}{}\doxysection{com.\+mycompany.\+javafxapplication1.\+DB Class Reference}
+\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB}\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+
+
+Collaboration diagram for com.\+mycompany.\+javafxapplication1.\+DB\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=291pt]{classcom_1_1mycompany_1_1javafxapplication1_1_1DB__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ad6aa62a6bd3dd6743da59166d43979b0}{create\+Table}} (String table\+Name)  throws Class\+Not\+Found\+Exception 
+\begin{DoxyCompactList}\small\item\em create a new table \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_af32d327cef129fee04b02c0871fa5896}{add\+Data\+To\+DB}} (String user, String password)  throws Invalid\+Key\+Spec\+Exception, Class\+Not\+Found\+Exception 
+\begin{DoxyCompactList}\small\item\em add data to the database method \end{DoxyCompactList}\item 
+Observable\+List$<$ \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1User}{User}} $>$ \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a3bfb280c1ca3aa1be88d5ac954da44f1}{get\+Data\+From\+Table}} ()  throws Class\+Not\+Found\+Exception 
+\begin{DoxyCompactList}\small\item\em get data from the Database method @retunr results as Result\+Set \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a077ecdbe68aa4582adfc80d7b31ca9be}{validate\+User}} (String user, String pass)  throws Invalid\+Key\+Spec\+Exception, Class\+Not\+Found\+Exception 
+\begin{DoxyCompactList}\small\item\em decode password method \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a380806ca30c22cc237ec00cae40cbe82}{generate\+Secure\+Password}} (String password)  throws Invalid\+Key\+Spec\+Exception 
+\begin{DoxyCompactList}\small\item\em generates a secure pass \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a45694daa43a74f8e35e52931cbcdda24}{get\+Table\+Name}} ()
+\begin{DoxyCompactList}\small\item\em get table name \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a8ecdc9a2ce4eaa03daac3850dafc5e51}{log}} (String message)
+\begin{DoxyCompactList}\small\item\em print a message on screen method \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a0d4b498e92dadb3cd0886f1f7d8ff8e8}{get\+Saltvalue}} (int length)
+\begin{DoxyCompactList}\small\item\em gets the salt value \end{DoxyCompactList}\item 
+byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ae7a1eaceac7011c6999eebbf425b84fa}{hash}} (char\mbox{[}$\,$\mbox{]} password, byte\mbox{[}$\,$\mbox{]} salt)  throws Invalid\+Key\+Spec\+Exception 
+\begin{DoxyCompactList}\small\item\em Method to generate the hash value. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_abe4f6c9eb4d1569fe093df435327706a}{file\+Name}} = \char`\"{}jdbc\+:sqlite\+:comp20081.\+db\char`\"{}
+\item 
+int \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ae0e277841130fc4e71f16ab067d8f1da}{timeout}} = 30
+\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a131071d780ce74a773148f2c848be7d7}{data\+Base\+Name}} = \char`\"{}C\+O\+M\+P20081\char`\"{}
+\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a49ff6289025144d8f22b4f9df65bf751}{data\+Base\+Table\+Name}} = \char`\"{}Users\char`\"{}
+\item 
+Random \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a762e82fbffcdcbd2baea89c2c90f854e}{random}} = new Secure\+Random()
+\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a6d2c4dc96c418bd3dfa173fca30b05c1}{characters}} = \char`\"{}0123456789A\+B\+C\+D\+E\+F\+G\+H\+I\+J\+K\+L\+M\+N\+O\+P\+Q\+R\+S\+T\+U\+V\+W\+X\+Y\+Zabcdefghijklmnopqrstuvwxyz\char`\"{}
+\item 
+int \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_aecef1e5bd454a86bdc89c5aa4698d9c4}{iterations}} = 10000
+\item 
+int \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a2a0acc1de5279198fcd98e2485bb050a}{keylength}} = 256
+\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_af557de81f7e317e988e0a944a46a0352}{salt\+Value}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+ntu-\/user 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_af32d327cef129fee04b02c0871fa5896}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_af32d327cef129fee04b02c0871fa5896}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!addDataToDB@{addDataToDB}}
+\index{addDataToDB@{addDataToDB}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{addDataToDB()}{addDataToDB()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+D\+B.\+add\+Data\+To\+DB (\begin{DoxyParamCaption}\item[{String}]{user,  }\item[{String}]{password }\end{DoxyParamCaption}) throws Invalid\+Key\+Spec\+Exception, Class\+Not\+Found\+Exception}
+
+
+
+add data to the database method 
+
+
+\begin{DoxyParams}{Parameters}
+{\em user} & name of type String \\
+\hline
+{\em password} & of type String \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ad6aa62a6bd3dd6743da59166d43979b0}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ad6aa62a6bd3dd6743da59166d43979b0}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!createTable@{createTable}}
+\index{createTable@{createTable}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{createTable()}{createTable()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+D\+B.\+create\+Table (\begin{DoxyParamCaption}\item[{String}]{table\+Name }\end{DoxyParamCaption}) throws Class\+Not\+Found\+Exception}
+
+
+
+create a new table 
+
+
+\begin{DoxyParams}{Parameters}
+{\em table\+Name} & name of type String \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a380806ca30c22cc237ec00cae40cbe82}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a380806ca30c22cc237ec00cae40cbe82}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!generateSecurePassword@{generateSecurePassword}}
+\index{generateSecurePassword@{generateSecurePassword}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{generateSecurePassword()}{generateSecurePassword()}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+D\+B.\+generate\+Secure\+Password (\begin{DoxyParamCaption}\item[{String}]{password }\end{DoxyParamCaption}) throws Invalid\+Key\+Spec\+Exception}
+
+
+
+generates a secure pass 
+
+\begin{DoxyReturn}{Returns}
+the secure pass 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a3bfb280c1ca3aa1be88d5ac954da44f1}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a3bfb280c1ca3aa1be88d5ac954da44f1}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!getDataFromTable@{getDataFromTable}}
+\index{getDataFromTable@{getDataFromTable}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{getDataFromTable()}{getDataFromTable()}}
+{\footnotesize\ttfamily Observable\+List$<$\mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1User}{User}}$>$ com.\+mycompany.\+javafxapplication1.\+D\+B.\+get\+Data\+From\+Table (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) throws Class\+Not\+Found\+Exception}
+
+
+
+get data from the Database method @retunr results as Result\+Set 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a0d4b498e92dadb3cd0886f1f7d8ff8e8}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a0d4b498e92dadb3cd0886f1f7d8ff8e8}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!getSaltvalue@{getSaltvalue}}
+\index{getSaltvalue@{getSaltvalue}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{getSaltvalue()}{getSaltvalue()}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+D\+B.\+get\+Saltvalue (\begin{DoxyParamCaption}\item[{int}]{length }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+gets the salt value 
+
+\begin{DoxyReturn}{Returns}
+string after the the salt 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a45694daa43a74f8e35e52931cbcdda24}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a45694daa43a74f8e35e52931cbcdda24}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!getTableName@{getTableName}}
+\index{getTableName@{getTableName}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{getTableName()}{getTableName()}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+D\+B.\+get\+Table\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+get table name 
+
+\begin{DoxyReturn}{Returns}
+table name as String 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ae7a1eaceac7011c6999eebbf425b84fa}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ae7a1eaceac7011c6999eebbf425b84fa}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!hash@{hash}}
+\index{hash@{hash}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{hash()}{hash()}}
+{\footnotesize\ttfamily byte \mbox{[}$\,$\mbox{]} com.\+mycompany.\+javafxapplication1.\+D\+B.\+hash (\begin{DoxyParamCaption}\item[{char\mbox{[}$\,$\mbox{]}}]{password,  }\item[{byte\mbox{[}$\,$\mbox{]}}]{salt }\end{DoxyParamCaption}) throws Invalid\+Key\+Spec\+Exception\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Method to generate the hash value. 
+
+\begin{DoxyReturn}{Returns}
+hashed pass 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a8ecdc9a2ce4eaa03daac3850dafc5e51}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a8ecdc9a2ce4eaa03daac3850dafc5e51}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!log@{log}}
+\index{log@{log}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{log()}{log()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+D\+B.\+log (\begin{DoxyParamCaption}\item[{String}]{message }\end{DoxyParamCaption})}
+
+
+
+print a message on screen method 
+
+
+\begin{DoxyParams}{Parameters}
+{\em message} & of type String \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a077ecdbe68aa4582adfc80d7b31ca9be}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a077ecdbe68aa4582adfc80d7b31ca9be}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!validateUser@{validateUser}}
+\index{validateUser@{validateUser}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{validateUser()}{validateUser()}}
+{\footnotesize\ttfamily boolean com.\+mycompany.\+javafxapplication1.\+D\+B.\+validate\+User (\begin{DoxyParamCaption}\item[{String}]{user,  }\item[{String}]{pass }\end{DoxyParamCaption}) throws Invalid\+Key\+Spec\+Exception, Class\+Not\+Found\+Exception}
+
+
+
+decode password method 
+
+
+\begin{DoxyParams}{Parameters}
+{\em user} & name as type String \\
+\hline
+{\em pass} & plain password of type String \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true if the credentials are valid, otherwise false 
+\end{DoxyReturn}
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a6d2c4dc96c418bd3dfa173fca30b05c1}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a6d2c4dc96c418bd3dfa173fca30b05c1}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!characters@{characters}}
+\index{characters@{characters}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{characters}{characters}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+D\+B.\+characters = \char`\"{}0123456789A\+B\+C\+D\+E\+F\+G\+H\+I\+J\+K\+L\+M\+N\+O\+P\+Q\+R\+S\+T\+U\+V\+W\+X\+Y\+Zabcdefghijklmnopqrstuvwxyz\char`\"{}\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a131071d780ce74a773148f2c848be7d7}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a131071d780ce74a773148f2c848be7d7}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!dataBaseName@{dataBaseName}}
+\index{dataBaseName@{dataBaseName}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{dataBaseName}{dataBaseName}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+D\+B.\+data\+Base\+Name = \char`\"{}C\+O\+M\+P20081\char`\"{}\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a49ff6289025144d8f22b4f9df65bf751}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a49ff6289025144d8f22b4f9df65bf751}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!dataBaseTableName@{dataBaseTableName}}
+\index{dataBaseTableName@{dataBaseTableName}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{dataBaseTableName}{dataBaseTableName}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+D\+B.\+data\+Base\+Table\+Name = \char`\"{}Users\char`\"{}\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_abe4f6c9eb4d1569fe093df435327706a}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_abe4f6c9eb4d1569fe093df435327706a}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!fileName@{fileName}}
+\index{fileName@{fileName}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{fileName}{fileName}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+D\+B.\+file\+Name = \char`\"{}jdbc\+:sqlite\+:comp20081.\+db\char`\"{}\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_aecef1e5bd454a86bdc89c5aa4698d9c4}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_aecef1e5bd454a86bdc89c5aa4698d9c4}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!iterations@{iterations}}
+\index{iterations@{iterations}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{iterations}{iterations}}
+{\footnotesize\ttfamily int com.\+mycompany.\+javafxapplication1.\+D\+B.\+iterations = 10000\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a2a0acc1de5279198fcd98e2485bb050a}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a2a0acc1de5279198fcd98e2485bb050a}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!keylength@{keylength}}
+\index{keylength@{keylength}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{keylength}{keylength}}
+{\footnotesize\ttfamily int com.\+mycompany.\+javafxapplication1.\+D\+B.\+keylength = 256\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a762e82fbffcdcbd2baea89c2c90f854e}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_a762e82fbffcdcbd2baea89c2c90f854e}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!random@{random}}
+\index{random@{random}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{random}{random}}
+{\footnotesize\ttfamily Random com.\+mycompany.\+javafxapplication1.\+D\+B.\+random = new Secure\+Random()\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_af557de81f7e317e988e0a944a46a0352}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_af557de81f7e317e988e0a944a46a0352}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!saltValue@{saltValue}}
+\index{saltValue@{saltValue}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{saltValue}{saltValue}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+D\+B.\+salt\+Value\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ae0e277841130fc4e71f16ab067d8f1da}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1DB_ae0e277841130fc4e71f16ab067d8f1da}} 
+\index{com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}!timeout@{timeout}}
+\index{timeout@{timeout}!com.mycompany.javafxapplication1.DB@{com.mycompany.javafxapplication1.DB}}
+\doxysubsubsection{\texorpdfstring{timeout}{timeout}}
+{\footnotesize\ttfamily int com.\+mycompany.\+javafxapplication1.\+D\+B.\+timeout = 30\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/com/mycompany/javafxapplication1/\mbox{\hyperlink{DB_8java}{D\+B.\+java}}\end{DoxyCompactItemize}

@@ -1,0 +1,166 @@
+\hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController}{}\doxysection{com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller Class Reference}
+\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController}\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+
+
+The \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController}{Edit\+Profile\+Controller}} class is responsible for handling user profile editing and deletion.  
+
+
+
+
+Collaboration diagram for com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a1a587f210e8ff430cc48dc29d4ab606c}{initialize}} ()
+\begin{DoxyCompactList}\small\item\em Initializes the controller class. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a3b453a4a02b5c408279b3e639734d809}{set\+Current\+Username}} (String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a441802e31c9c76b98a63d4585e1971bc}{current\+Username}})
+\begin{DoxyCompactList}\small\item\em Sets the username of the currently logged in user. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a43fc7c8e212edb3826d0ff1345ce3d27}{database}} = \char`\"{}jdbc\+:sqlite\+:comp20081.\+db\char`\"{}
+\begin{DoxyCompactList}\small\item\em The U\+RL of the S\+Q\+Lite database. \end{DoxyCompactList}\item 
+Text\+Field \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a250df583636c773f91d64e2e4277428b}{username\+Field}}
+\item 
+Password\+Field \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_ae78b482f2a498bb1924f9619a627d41e}{new\+Password\+Field}}
+\item 
+Password\+Field \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_acf3e3e04b12277a627b1e00875dda8ac}{confirm\+New\+Password\+Field}}
+\item 
+Button \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a40499a625bd1317e63b3fa416699a433}{save\+Button}}
+\item 
+Button \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a10c9fecb4cec8f6e9f6376c63ee76681}{delete\+Button}}
+\item 
+Button \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_abf60c486dbd70936656aeaf16feb8cec}{back\+Button}}
+\item 
+F\+X\+M\+L\+Loader \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a070738375a6486aa0bf531b56945afc0}{loader}}
+\item 
+Parent \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a7c124e0ec922003b0551596ab442a69e}{root}}
+\item 
+\mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB}{DB}} \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a9d74ff6e91d5ecf8c57633af9bcd89db}{db}}
+\begin{DoxyCompactList}\small\item\em The instance of the \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB}{DB}} class. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a441802e31c9c76b98a63d4585e1971bc}{current\+Username}}
+\begin{DoxyCompactList}\small\item\em The username of the currently logged in user. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController}{Edit\+Profile\+Controller}} class is responsible for handling user profile editing and deletion. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a1a587f210e8ff430cc48dc29d4ab606c}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a1a587f210e8ff430cc48dc29d4ab606c}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!initialize@{initialize}}
+\index{initialize@{initialize}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{initialize()}{initialize()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+initialize (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Initializes the controller class. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a3b453a4a02b5c408279b3e639734d809}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a3b453a4a02b5c408279b3e639734d809}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!setCurrentUsername@{setCurrentUsername}}
+\index{setCurrentUsername@{setCurrentUsername}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{setCurrentUsername()}{setCurrentUsername()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+set\+Current\+Username (\begin{DoxyParamCaption}\item[{String}]{current\+Username }\end{DoxyParamCaption})}
+
+
+
+Sets the username of the currently logged in user. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em current\+Username} & The username of the currently logged in user. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_abf60c486dbd70936656aeaf16feb8cec}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_abf60c486dbd70936656aeaf16feb8cec}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!backButton@{backButton}}
+\index{backButton@{backButton}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{backButton}{backButton}}
+{\footnotesize\ttfamily Button com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+back\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_acf3e3e04b12277a627b1e00875dda8ac}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_acf3e3e04b12277a627b1e00875dda8ac}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!confirmNewPasswordField@{confirmNewPasswordField}}
+\index{confirmNewPasswordField@{confirmNewPasswordField}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{confirmNewPasswordField}{confirmNewPasswordField}}
+{\footnotesize\ttfamily Password\+Field com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+confirm\+New\+Password\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a441802e31c9c76b98a63d4585e1971bc}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a441802e31c9c76b98a63d4585e1971bc}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!currentUsername@{currentUsername}}
+\index{currentUsername@{currentUsername}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{currentUsername}{currentUsername}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+current\+Username\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The username of the currently logged in user. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a43fc7c8e212edb3826d0ff1345ce3d27}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a43fc7c8e212edb3826d0ff1345ce3d27}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!database@{database}}
+\index{database@{database}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{database}{database}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+database = \char`\"{}jdbc\+:sqlite\+:comp20081.\+db\char`\"{}\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The U\+RL of the S\+Q\+Lite database. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a9d74ff6e91d5ecf8c57633af9bcd89db}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a9d74ff6e91d5ecf8c57633af9bcd89db}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!db@{db}}
+\index{db@{db}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{db}{db}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB}{DB}} com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+db\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The instance of the \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1DB}{DB}} class. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a10c9fecb4cec8f6e9f6376c63ee76681}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a10c9fecb4cec8f6e9f6376c63ee76681}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!deleteButton@{deleteButton}}
+\index{deleteButton@{deleteButton}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{deleteButton}{deleteButton}}
+{\footnotesize\ttfamily Button com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+delete\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a070738375a6486aa0bf531b56945afc0}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a070738375a6486aa0bf531b56945afc0}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!loader@{loader}}
+\index{loader@{loader}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{loader}{loader}}
+{\footnotesize\ttfamily F\+X\+M\+L\+Loader com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+loader\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_ae78b482f2a498bb1924f9619a627d41e}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_ae78b482f2a498bb1924f9619a627d41e}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!newPasswordField@{newPasswordField}}
+\index{newPasswordField@{newPasswordField}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{newPasswordField}{newPasswordField}}
+{\footnotesize\ttfamily Password\+Field com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+new\+Password\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a7c124e0ec922003b0551596ab442a69e}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a7c124e0ec922003b0551596ab442a69e}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!root@{root}}
+\index{root@{root}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{root}{root}}
+{\footnotesize\ttfamily Parent com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+root\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a40499a625bd1317e63b3fa416699a433}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a40499a625bd1317e63b3fa416699a433}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!saveButton@{saveButton}}
+\index{saveButton@{saveButton}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{saveButton}{saveButton}}
+{\footnotesize\ttfamily Button com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+save\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a250df583636c773f91d64e2e4277428b}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1EditProfileController_a250df583636c773f91d64e2e4277428b}} 
+\index{com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}!usernameField@{usernameField}}
+\index{usernameField@{usernameField}!com.mycompany.javafxapplication1.EditProfileController@{com.mycompany.javafxapplication1.EditProfileController}}
+\doxysubsubsection{\texorpdfstring{usernameField}{usernameField}}
+{\footnotesize\ttfamily Text\+Field com.\+mycompany.\+javafxapplication1.\+Edit\+Profile\+Controller.\+username\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/com/mycompany/javafxapplication1/\mbox{\hyperlink{EditProfileController_8java}{Edit\+Profile\+Controller.\+java}}\end{DoxyCompactItemize}

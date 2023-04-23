@@ -1,0 +1,357 @@
+\hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController}{}\doxysection{com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller Class Reference}
+\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController}\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+
+
+The \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController}{File\+Handling\+Controller}} class is the controller for the file handling scene of the Java\+FX application.  
+
+
+
+
+Collaboration diagram for com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a090fb2db4703787874bc8a8ca915240f}{initialize}} ()  throws Interrupted\+Exception 
+\begin{DoxyCompactList}\small\item\em Initializes the \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController}{File\+Handling\+Controller}}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a123d6f8a8b7166cd241c5b3d1e02c08a}{load\+File\+List}} ()  throws I\+O\+Exception, Interrupted\+Exception 
+\begin{DoxyCompactList}\small\item\em Loads the list of files into the file\+List\+View. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a9670c595b0a1728475c0b2c482153934}{create\+New\+File}} ()
+\begin{DoxyCompactList}\small\item\em Creates a new file. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a49dc60afa69c5d0d3f584fe104846b06}{refresh\+File\+List}} ()
+\begin{DoxyCompactList}\small\item\em Refreshes the list of files in the file\+List\+View. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a944205efc329f65db1d5debb957d81d3}{upload\+File}} ()
+\begin{DoxyCompactList}\small\item\em Uploads the selected file to the containers after splitting it into chunks. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a2d645851e9740695e9d6b3e69857c8b5}{rename\+File}} ()
+\begin{DoxyCompactList}\small\item\em Renames the selected file and its chunks. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ad5059543bc5eefdee1cdc9ea26350dac}{rename\+Chunk\+In\+Container}} (String old\+Chunk\+File\+Name, String new\+Chunk\+File\+Name, String container\+Ip)
+\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a7922b1240140a005906c00126394d128}{copy\+File}} ()
+\begin{DoxyCompactList}\small\item\em copies the selected file to a location \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a025cd6cf51bef0c98c7146a75dbb52dd}{show\+Error\+Alert}} (String title, String message)
+\begin{DoxyCompactList}\small\item\em Displays an error alert dialog box with the given title and message. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a4514762293b545ecfa8967339b2bde3c}{download\+File}} ()
+\begin{DoxyCompactList}\small\item\em Downloads the selected file in chunks from multiple containers, merges them into the original file,. \end{DoxyCompactList}\item 
+File \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_aab54d9494da656d16a942735e36e6971}{download\+File\+From\+Container}} (String file\+Name, String container\+Ip)
+\begin{DoxyCompactList}\small\item\em Downloads a file from a container to the local file system. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_accb9e15dd9d242b80ccbb0ee6be95194}{move\+Chunk\+To\+Deleted\+Files\+Folder}} (String chunk\+File\+Name, String container\+Ip)
+\begin{DoxyCompactList}\small\item\em Moves a chunk file to the \char`\"{}deleted\+\_\+files\char`\"{} folder in a container. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ab3244cea3565452c08fffdb72f01ee3e}{delete\+Chunk\+From\+Container}} (String chunk\+File\+Name, String container\+Ip)
+\begin{DoxyCompactList}\small\item\em Deletes a chunk file from a container by moving it to the \char`\"{}deleted\+\_\+files\char`\"{} folder. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_af1c2eb66831e2d055af33869e4039c25}{delete\+File}} ()
+\begin{DoxyCompactList}\small\item\em Deletes a selected file from all containers. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a3fcc674334887100c9c91b7843ef422d}{erase\+File\+After30\+Days}} ()
+\begin{DoxyCompactList}\small\item\em Deletes files from the \char`\"{}deleted\+\_\+files\char`\"{} folder that are older than 30 days in all containers. \end{DoxyCompactList}\item 
+List$<$ File $>$ \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a1b68b005e7a543bb35653a1ac353c50f}{split\+File}} (File file)  throws I\+O\+Exception 
+\item 
+String \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a2fba30240a6c8dbc14a2b9a7fcb2f171}{get\+Container\+Ip\+By\+Index}} (int index)
+\item 
+File \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ad73d91ed47451ed713ac7ba188476243}{merge\+Chunks}} (List$<$ File $>$ file\+Chunks)  throws I\+O\+Exception 
+\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a57ee813bdf21a272d7a41ee8a1efa8d7}{open\+File}} (File file)
+\item 
+void \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a4199f4dec86f14ad1ff2ad4f901e7ded}{upload\+Chunk\+To\+Container}} (File chunk, String container\+Ip)
+\item 
+File \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a8f121db62a1dc01820adf9dcc9ee371d}{download\+Chunk\+From\+Container}} (String file\+Name, String container\+Ip)
+\end{DoxyCompactItemize}
+\doxysubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+List\+View$<$ String $>$ \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a5d3b5cea9debc5c5a7639829a23c1e06}{file\+List\+View}}
+\item 
+Button \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a44a01893677035b89d2dc73987787b1d}{upload\+File\+Button}}
+\item 
+Button \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_acbaca4f8a090e7d58007abcc63050854}{download\+File\+Button}}
+\item 
+Map$<$ String, String $>$ \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a11c6003d2b29521fd95b1ceb5ce99aa0}{container\+Names\+To\+Ip\+Map}} = new Hash\+Map$<$$>$()
+\item 
+List$<$ String $>$ \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a56b2cf974322c3e5e466c3224c389af6}{container\+Ips}} = new Array\+List$<$$>$()
+\item 
+File\+Chooser \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a115e17c7ce2412d312dc0443ffa4da0c}{file\+Chooser}} = new File\+Chooser()
+\item 
+Map$<$ String, String $>$ \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_af9b5925bc291c441b26f4235975e8056}{file\+Name\+To\+Local\+Path\+Map}} = new Hash\+Map$<$$>$()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController}{File\+Handling\+Controller}} class is the controller for the file handling scene of the Java\+FX application. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a7922b1240140a005906c00126394d128}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a7922b1240140a005906c00126394d128}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!copyFile@{copyFile}}
+\index{copyFile@{copyFile}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{copyFile()}{copyFile()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+copy\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+copies the selected file to a location 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a9670c595b0a1728475c0b2c482153934}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a9670c595b0a1728475c0b2c482153934}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!createNewFile@{createNewFile}}
+\index{createNewFile@{createNewFile}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{createNewFile()}{createNewFile()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+create\+New\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Creates a new file. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ab3244cea3565452c08fffdb72f01ee3e}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ab3244cea3565452c08fffdb72f01ee3e}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!deleteChunkFromContainer@{deleteChunkFromContainer}}
+\index{deleteChunkFromContainer@{deleteChunkFromContainer}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{deleteChunkFromContainer()}{deleteChunkFromContainer()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+delete\+Chunk\+From\+Container (\begin{DoxyParamCaption}\item[{String}]{chunk\+File\+Name,  }\item[{String}]{container\+Ip }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Deletes a chunk file from a container by moving it to the \char`\"{}deleted\+\_\+files\char`\"{} folder. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em chunk\+File\+Name} & the name of the chunk file to delete \\
+\hline
+{\em container\+Ip} & the IP address of the container to delete the chunk from \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_af1c2eb66831e2d055af33869e4039c25}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_af1c2eb66831e2d055af33869e4039c25}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!deleteFile@{deleteFile}}
+\index{deleteFile@{deleteFile}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{deleteFile()}{deleteFile()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+delete\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Deletes a selected file from all containers. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a8f121db62a1dc01820adf9dcc9ee371d}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a8f121db62a1dc01820adf9dcc9ee371d}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!downloadChunkFromContainer@{downloadChunkFromContainer}}
+\index{downloadChunkFromContainer@{downloadChunkFromContainer}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{downloadChunkFromContainer()}{downloadChunkFromContainer()}}
+{\footnotesize\ttfamily File com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+download\+Chunk\+From\+Container (\begin{DoxyParamCaption}\item[{String}]{file\+Name,  }\item[{String}]{container\+Ip }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a4514762293b545ecfa8967339b2bde3c}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a4514762293b545ecfa8967339b2bde3c}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!downloadFile@{downloadFile}}
+\index{downloadFile@{downloadFile}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{downloadFile()}{downloadFile()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+download\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Downloads the selected file in chunks from multiple containers, merges them into the original file,. 
+
+and moves the merged file to the \char`\"{}downloaded files\char`\"{} folder on the desktop.
+
+If no file is selected, prints \char`\"{}\+No file selected\char`\"{} to the console.
+
+This method also updates the file\+Name\+To\+Local\+Path\+Map with the path of the moved merged file.
+
+Note\+: This method is intended to be called when the \char`\"{}\+Download\char`\"{} button is clicked. \mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_aab54d9494da656d16a942735e36e6971}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_aab54d9494da656d16a942735e36e6971}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!downloadFileFromContainer@{downloadFileFromContainer}}
+\index{downloadFileFromContainer@{downloadFileFromContainer}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{downloadFileFromContainer()}{downloadFileFromContainer()}}
+{\footnotesize\ttfamily File com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+download\+File\+From\+Container (\begin{DoxyParamCaption}\item[{String}]{file\+Name,  }\item[{String}]{container\+Ip }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Downloads a file from a container to the local file system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em file\+Name} & the name of the file to download\\
+\hline
+{\em container\+Ip} & the IP address of the container to download from\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+a File object representing the downloaded file 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a3fcc674334887100c9c91b7843ef422d}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a3fcc674334887100c9c91b7843ef422d}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!eraseFileAfter30Days@{eraseFileAfter30Days}}
+\index{eraseFileAfter30Days@{eraseFileAfter30Days}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{eraseFileAfter30Days()}{eraseFileAfter30Days()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+erase\+File\+After30\+Days (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Deletes files from the \char`\"{}deleted\+\_\+files\char`\"{} folder that are older than 30 days in all containers. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a2fba30240a6c8dbc14a2b9a7fcb2f171}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a2fba30240a6c8dbc14a2b9a7fcb2f171}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!getContainerIpByIndex@{getContainerIpByIndex}}
+\index{getContainerIpByIndex@{getContainerIpByIndex}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{getContainerIpByIndex()}{getContainerIpByIndex()}}
+{\footnotesize\ttfamily String com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+get\+Container\+Ip\+By\+Index (\begin{DoxyParamCaption}\item[{int}]{index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a090fb2db4703787874bc8a8ca915240f}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a090fb2db4703787874bc8a8ca915240f}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!initialize@{initialize}}
+\index{initialize@{initialize}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{initialize()}{initialize()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+initialize (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) throws Interrupted\+Exception}
+
+
+
+Initializes the \mbox{\hyperlink{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController}{File\+Handling\+Controller}}. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a123d6f8a8b7166cd241c5b3d1e02c08a}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a123d6f8a8b7166cd241c5b3d1e02c08a}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!loadFileList@{loadFileList}}
+\index{loadFileList@{loadFileList}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{loadFileList()}{loadFileList()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+load\+File\+List (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) throws I\+O\+Exception, Interrupted\+Exception\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Loads the list of files into the file\+List\+View. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ad73d91ed47451ed713ac7ba188476243}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ad73d91ed47451ed713ac7ba188476243}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!mergeChunks@{mergeChunks}}
+\index{mergeChunks@{mergeChunks}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{mergeChunks()}{mergeChunks()}}
+{\footnotesize\ttfamily File com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+merge\+Chunks (\begin{DoxyParamCaption}\item[{List$<$ File $>$}]{file\+Chunks }\end{DoxyParamCaption}) throws I\+O\+Exception\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_accb9e15dd9d242b80ccbb0ee6be95194}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_accb9e15dd9d242b80ccbb0ee6be95194}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!moveChunkToDeletedFilesFolder@{moveChunkToDeletedFilesFolder}}
+\index{moveChunkToDeletedFilesFolder@{moveChunkToDeletedFilesFolder}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{moveChunkToDeletedFilesFolder()}{moveChunkToDeletedFilesFolder()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+move\+Chunk\+To\+Deleted\+Files\+Folder (\begin{DoxyParamCaption}\item[{String}]{chunk\+File\+Name,  }\item[{String}]{container\+Ip }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Moves a chunk file to the \char`\"{}deleted\+\_\+files\char`\"{} folder in a container. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em chunk\+File\+Name} & the name of the chunk file to move\\
+\hline
+{\em container\+Ip} & the IP address of the container to move the chunk from \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a57ee813bdf21a272d7a41ee8a1efa8d7}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a57ee813bdf21a272d7a41ee8a1efa8d7}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!openFile@{openFile}}
+\index{openFile@{openFile}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{openFile()}{openFile()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+open\+File (\begin{DoxyParamCaption}\item[{File}]{file }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a49dc60afa69c5d0d3f584fe104846b06}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a49dc60afa69c5d0d3f584fe104846b06}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!refreshFileList@{refreshFileList}}
+\index{refreshFileList@{refreshFileList}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{refreshFileList()}{refreshFileList()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+refresh\+File\+List (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Refreshes the list of files in the file\+List\+View. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ad5059543bc5eefdee1cdc9ea26350dac}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_ad5059543bc5eefdee1cdc9ea26350dac}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!renameChunkInContainer@{renameChunkInContainer}}
+\index{renameChunkInContainer@{renameChunkInContainer}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{renameChunkInContainer()}{renameChunkInContainer()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+rename\+Chunk\+In\+Container (\begin{DoxyParamCaption}\item[{String}]{old\+Chunk\+File\+Name,  }\item[{String}]{new\+Chunk\+File\+Name,  }\item[{String}]{container\+Ip }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a2d645851e9740695e9d6b3e69857c8b5}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a2d645851e9740695e9d6b3e69857c8b5}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!renameFile@{renameFile}}
+\index{renameFile@{renameFile}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{renameFile()}{renameFile()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+rename\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Renames the selected file and its chunks. 
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a025cd6cf51bef0c98c7146a75dbb52dd}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a025cd6cf51bef0c98c7146a75dbb52dd}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!showErrorAlert@{showErrorAlert}}
+\index{showErrorAlert@{showErrorAlert}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{showErrorAlert()}{showErrorAlert()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+show\+Error\+Alert (\begin{DoxyParamCaption}\item[{String}]{title,  }\item[{String}]{message }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Displays an error alert dialog box with the given title and message. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em title} & the title of the error alert dialog box \\
+\hline
+{\em message} & the message to be displayed in the error alert dialog box \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a1b68b005e7a543bb35653a1ac353c50f}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a1b68b005e7a543bb35653a1ac353c50f}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!splitFile@{splitFile}}
+\index{splitFile@{splitFile}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{splitFile()}{splitFile()}}
+{\footnotesize\ttfamily List$<$File$>$ com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+split\+File (\begin{DoxyParamCaption}\item[{File}]{file }\end{DoxyParamCaption}) throws I\+O\+Exception\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a4199f4dec86f14ad1ff2ad4f901e7ded}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a4199f4dec86f14ad1ff2ad4f901e7ded}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!uploadChunkToContainer@{uploadChunkToContainer}}
+\index{uploadChunkToContainer@{uploadChunkToContainer}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{uploadChunkToContainer()}{uploadChunkToContainer()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+upload\+Chunk\+To\+Container (\begin{DoxyParamCaption}\item[{File}]{chunk,  }\item[{String}]{container\+Ip }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a944205efc329f65db1d5debb957d81d3}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a944205efc329f65db1d5debb957d81d3}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!uploadFile@{uploadFile}}
+\index{uploadFile@{uploadFile}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{uploadFile()}{uploadFile()}}
+{\footnotesize\ttfamily void com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+upload\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Uploads the selected file to the containers after splitting it into chunks. 
+
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a56b2cf974322c3e5e466c3224c389af6}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a56b2cf974322c3e5e466c3224c389af6}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!containerIps@{containerIps}}
+\index{containerIps@{containerIps}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{containerIps}{containerIps}}
+{\footnotesize\ttfamily List$<$String$>$ com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+container\+Ips = new Array\+List$<$$>$()\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a11c6003d2b29521fd95b1ceb5ce99aa0}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a11c6003d2b29521fd95b1ceb5ce99aa0}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!containerNamesToIpMap@{containerNamesToIpMap}}
+\index{containerNamesToIpMap@{containerNamesToIpMap}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{containerNamesToIpMap}{containerNamesToIpMap}}
+{\footnotesize\ttfamily Map$<$String, String$>$ com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+container\+Names\+To\+Ip\+Map = new Hash\+Map$<$$>$()\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_acbaca4f8a090e7d58007abcc63050854}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_acbaca4f8a090e7d58007abcc63050854}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!downloadFileButton@{downloadFileButton}}
+\index{downloadFileButton@{downloadFileButton}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{downloadFileButton}{downloadFileButton}}
+{\footnotesize\ttfamily Button com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+download\+File\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a115e17c7ce2412d312dc0443ffa4da0c}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a115e17c7ce2412d312dc0443ffa4da0c}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!fileChooser@{fileChooser}}
+\index{fileChooser@{fileChooser}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{fileChooser}{fileChooser}}
+{\footnotesize\ttfamily File\+Chooser com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+file\+Chooser = new File\+Chooser()\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a5d3b5cea9debc5c5a7639829a23c1e06}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a5d3b5cea9debc5c5a7639829a23c1e06}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!fileListView@{fileListView}}
+\index{fileListView@{fileListView}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{fileListView}{fileListView}}
+{\footnotesize\ttfamily List\+View$<$String$>$ com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+file\+List\+View\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_af9b5925bc291c441b26f4235975e8056}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_af9b5925bc291c441b26f4235975e8056}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!fileNameToLocalPathMap@{fileNameToLocalPathMap}}
+\index{fileNameToLocalPathMap@{fileNameToLocalPathMap}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{fileNameToLocalPathMap}{fileNameToLocalPathMap}}
+{\footnotesize\ttfamily Map$<$String, String$>$ com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+file\+Name\+To\+Local\+Path\+Map = new Hash\+Map$<$$>$()\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a44a01893677035b89d2dc73987787b1d}\label{classcom_1_1mycompany_1_1javafxapplication1_1_1FileHandlingController_a44a01893677035b89d2dc73987787b1d}} 
+\index{com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}!uploadFileButton@{uploadFileButton}}
+\index{uploadFileButton@{uploadFileButton}!com.mycompany.javafxapplication1.FileHandlingController@{com.mycompany.javafxapplication1.FileHandlingController}}
+\doxysubsubsection{\texorpdfstring{uploadFileButton}{uploadFileButton}}
+{\footnotesize\ttfamily Button com.\+mycompany.\+javafxapplication1.\+File\+Handling\+Controller.\+upload\+File\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/com/mycompany/javafxapplication1/\mbox{\hyperlink{FileHandlingController_8java}{File\+Handling\+Controller.\+java}}\end{DoxyCompactItemize}

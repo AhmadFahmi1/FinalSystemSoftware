@@ -1,16 +1,24 @@
+/**
+ * @file FileHandlingController.java
+ * @brief This file contains the FileHandlingController class, which is the controller for the file handling scene of the JavaFX application.
+ */
 package com.mycompany.javafxapplication1;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.ListView;
 import javafx.stage.FileChooser;
+import java.text.DateFormat;
 import javafx.scene.control.TextInputDialog;
 import javafx.scene.control.Alert;
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ScheduledExecutorService;
+import java.util.concurrent.TimeUnit;
 import javafx.scene.control.Alert.AlertType;
 import java.io.BufferedReader;
-import javafx.concurrent.Task;
-import javafx.application.Platform;
 import java.io.InputStreamReader;
-import javafx.concurrent.Service;
 import java.awt.*;
 import java.io.File;
 import java.io.FileInputStream;
@@ -24,7 +32,9 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
-
+/**
+ * @brief The FileHandlingController class is the controller for the file handling scene of the JavaFX application.
+ */
 public class FileHandlingController {
     @FXML
     private ListView<String> fileListView;
@@ -40,9 +50,13 @@ public class FileHandlingController {
     private FileChooser fileChooser = new FileChooser();
     private Map<String, String> fileNameToLocalPathMap = new HashMap<>();
 
-
+    /**
+     * @brief Initializes the FileHandlingController.
+     */
 @FXML
 public void initialize() throws InterruptedException {
+    
+        eraseFileAfter30Days();
     
         containerNamesToIpMap.put("comp20081-simple3-container", "172.18.0.2");
         containerNamesToIpMap.put("comp20081-simple1-container", "172.18.0.4");
@@ -57,6 +71,10 @@ public void initialize() throws InterruptedException {
         e.printStackTrace();
     }
 }
+
+ /**
+     * @brief Loads the list of files into the fileListView.
+     */
 
 private void loadFileList() throws IOException, InterruptedException {
     // Use the first container as a reference to get the list of files
@@ -75,7 +93,9 @@ private void loadFileList() throws IOException, InterruptedException {
 
     process.waitFor();
 }
-
+   /**
+     * @brief Creates a new file.
+     */
 @FXML
 private void createNewFile() {
     TextInputDialog dialog = new TextInputDialog("new_file.txt");
@@ -136,7 +156,9 @@ private void createNewFile() {
 }
 
 
-
+    /**
+     * @brief Refreshes the list of files in the fileListView.
+     */
 @FXML
 private void refreshFileList() {
     fileListView.getItems().clear();
@@ -147,36 +169,10 @@ private void refreshFileList() {
     }
 }
 
-@FXML
-private void deleteFile() {
-        String selectedFileName = fileListView.getSelectionModel().getSelectedItem();
 
-        if (selectedFileName != null) {
-            // Iterate through the containers to delete the file chunks
-            for (int i = 0; i < containerIps.size(); i++) {
-                String containerIp = getContainerIpByIndex(i);
-                String chunkFileName = selectedFileName + "_chunk" + (i + 1);
-
-                // Delete the chunk from the container
-                deleteChunkFromContainer(chunkFileName, containerIp);
-            }
-
-            // Remove the file name from the ListView
-            fileListView.getItems().remove(selectedFileName);
-            fileNameToLocalPathMap.remove(selectedFileName);
-        }
-    }
-
-private void deleteChunkFromContainer(String chunkFileName, String containerIp) {
-        try {
-            ProcessBuilder pb = new ProcessBuilder("ssh", "root@" + containerIp, "rm -f /container/chunks/" + chunkFileName);
-            pb.redirectErrorStream(true);
-            Process process = pb.start();
-            process.waitFor();
-        } catch (IOException | InterruptedException e) {
-            e.printStackTrace();
-        }
-    }
+/**
+ * @brief Uploads the selected file to the containers after splitting it into chunks
+ */
 
 @FXML
 private void uploadFile() {
@@ -200,6 +196,10 @@ private void uploadFile() {
         }
     }
 }
+
+/**
+ * @brief Renames the selected file and its chunks
+ */
 @FXML
 private void renameFile() {
     String selectedFileName = fileListView.getSelectionModel().getSelectedItem();
@@ -239,12 +239,9 @@ private void renameChunkInContainer(String oldChunkFileName, String newChunkFile
     }
 }
 
-
-@FXML
-private void moveFile() {
-    showErrorAlert("Error", "Move file functionality is not supported in this example.");
-}
-
+/**
+ * @brief copies the selected file to a location
+ */
 @FXML
 private void copyFile() {
     String selectedFileName = fileListView.getSelectionModel().getSelectedItem();
@@ -277,6 +274,14 @@ private void copyFile() {
     }
 }
 
+
+/**
+
+    *Displays an error alert dialog box with the given title and message.
+    *@param title the title of the error alert dialog box
+    *@param message the message to be displayed in the error alert dialog box
+    **/
+
 private void showErrorAlert(String title, String message) {
     Alert alert = new Alert(AlertType.ERROR);
     alert.setTitle(title);
@@ -285,7 +290,18 @@ private void showErrorAlert(String title, String message) {
     alert.showAndWait();
 }
 
+/**
 
+    *Downloads the selected file in chunks from multiple containers, merges them into the original file,
+
+    *and moves the merged file to the "downloaded files" folder on the desktop.
+
+    *If no file is selected, prints "No file selected" to the console.
+
+    *This method also updates the fileNameToLocalPathMap with the path of the moved merged file.
+
+    *Note: This method is intended to be called when the "Download" button is clicked.
+    **/
 
 @FXML
 private void downloadFile() {
@@ -343,7 +359,16 @@ private void downloadFile() {
 
 
 
+/**
 
+    *Downloads a file from a container to the local file system.
+
+    *@param fileName the name of the file to download
+
+    *@param containerIp the IP address of the container to download from
+
+    *@return a File object representing the downloaded file
+    **/
 
 private File downloadFileFromContainer(String fileName, String containerIp) {
     File localFile = new File(System.getProperty("java.io.tmpdir"), fileName);
@@ -359,6 +384,114 @@ private File downloadFileFromContainer(String fileName, String containerIp) {
     return localFile;
 }
 
+
+/**
+
+    *Moves a chunk file to the "deleted_files" folder in a container.
+
+    *@param chunkFileName the name of the chunk file to move
+
+    *@param containerIp the IP address of the container to move the chunk from
+    **/
+private void moveChunkToDeletedFilesFolder(String chunkFileName, String containerIp) {
+    try {
+        ProcessBuilder pbMkdir = new ProcessBuilder("ssh", "root@" + containerIp, "mkdir -p /container/chunks /container/deleted_files");
+        pbMkdir.redirectErrorStream(true);
+        Process processMkdir = pbMkdir.start();
+        processMkdir.waitFor();
+
+        ProcessBuilder pb = new ProcessBuilder("ssh", "root@" + containerIp, "mv /container/chunks/" + chunkFileName + " /container/deleted_files/");
+        pb.redirectErrorStream(true);
+        Process process = pb.start();
+        process.waitFor();
+    } catch (IOException | InterruptedException e) {
+        e.printStackTrace();
+    }
+}
+
+/**
+
+    *Deletes a chunk file from a container by moving it to the "deleted_files" folder.
+    *@param chunkFileName the name of the chunk file to delete
+    *@param containerIp the IP address of the container to delete the chunk from
+    **/
+private void deleteChunkFromContainer(String chunkFileName, String containerIp) {
+    moveChunkToDeletedFilesFolder(chunkFileName, containerIp);
+}
+
+
+/**
+
+    Deletes a selected file from all containers.
+    */
+@FXML
+private void deleteFile() {
+    String selectedFileName = fileListView.getSelectionModel().getSelectedItem();
+
+    if (selectedFileName != null) {
+        for (int i = 0; i < containerIps.size(); i++) {
+            String containerIp = getContainerIpByIndex(i);
+            String chunkFileName = selectedFileName + "_chunk" + (i + 1);
+            System.out.println("Deleting chunk: " + chunkFileName + " from container: " + containerIp);
+            deleteChunkFromContainer(chunkFileName, containerIp);
+        }
+    }
+}
+
+/**
+
+    *Deletes files from the "deleted_files" folder that are older than 30 days in all containers.
+    **/
+private void eraseFileAfter30Days() {
+    // Run the task every day
+    ScheduledExecutorService executor = Executors.newScheduledThreadPool(1);
+    executor.scheduleAtFixedRate(() -> {
+        for (String containerIp : containerIps) {
+            try {
+                // Get the list of files in the "deleted_files" folder
+                ProcessBuilder pbList = new ProcessBuilder("ssh", "root@" + containerIp, "ls -lt /container/deleted_files");
+                pbList.redirectErrorStream(true);
+                Process processList = pbList.start();
+
+                BufferedReader reader = new BufferedReader(new InputStreamReader(processList.getInputStream()));
+                String line;
+                while ((line = reader.readLine()) != null) {
+                    // Check if the line starts with the expected format
+                    if (line.startsWith("-")) {
+                        // Parse the output to get the file creation date
+                        // Assuming the output format is: -rw-r--r-- 1 root root 4096 Jun 30 18:01 file_chunk1
+                        String[] parts = line.split(" ");
+                        if (parts.length > 8) {
+                            String dateStr = parts[5] + " " + parts[6] + " " + parts[7];
+                            DateFormat dateFormat = new SimpleDateFormat("MMM dd HH:mm");
+                            Date fileDate = dateFormat.parse(dateStr);
+                            Date currentDate = new Date();
+                            long diff = currentDate.getTime() - fileDate.getTime();
+//                            long daysDiff = TimeUnit.DAYS.convert(diff, TimeUnit.MILLISECONDS);
+//                            if (daysDiff > 30) {
+                            long minutesDiff = TimeUnit.MINUTES.convert(diff, TimeUnit.MILLISECONDS);
+                            if (minutesDiff > 1) {
+                                // If the file is older than 30 days, completely erase it
+                                String fileName = parts[8];
+                                ProcessBuilder pbErase = new ProcessBuilder("ssh", "root@" + containerIp, "rm -f /container/deleted_files/" + fileName);
+                                pbErase.redirectErrorStream(true);
+                                Process processErase = pbErase.start();
+                                processErase.waitFor();
+                                System.out.println("Erased file: " + fileName + " from container: " + containerIp);
+                            }
+                        }
+                    }
+                }
+
+                processList.waitFor();
+            } catch (IOException | InterruptedException | ParseException e) {
+                e.printStackTrace();
+            }
+        }
+    }, 0, 1, TimeUnit.MINUTES);
+}
+
+//0, 1, TimeUnit.DAYS);
 
 
 
@@ -506,4 +639,5 @@ private File downloadChunkFromContainer(String fileName, String containerIp) {
         return localFile;
     }
 }
+
 

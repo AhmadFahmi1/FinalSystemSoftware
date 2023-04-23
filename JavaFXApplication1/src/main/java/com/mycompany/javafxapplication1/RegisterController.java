@@ -1,5 +1,7 @@
+/**
+    * The RegisterController class controls the registration of a new user in the system.
+    **/
 package com.mycompany.javafxapplication1;
-
 import java.util.Optional;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -38,6 +40,12 @@ public class RegisterController {
 
     @FXML
     private Button selectBtn;
+    
+    /**
+ * Checks whether the given password meets the minimum requirements for password strength.
+ * @param password The password to check.
+ * @return true if the password meets the requirements; false otherwise.
+ */
 
     private boolean isPasswordValid(String password) {
         if (password.length() < 8) {
@@ -54,6 +62,13 @@ public class RegisterController {
 
         return hasUpperCase.find() && hasLowerCase.find() && hasSymbol.find();
     }
+    /**
+ * Displays an alert dialog with the specified title, header, and content.
+ * @param type The type of alert dialog to display.
+ * @param title The title of the alert dialog.
+ * @param header The header text of the alert dialog.
+ * @param content The content text of the alert dialog.
+ */
 
     private void displayAlert(Alert.AlertType type, String title, String header, String content) {
         Alert alert = new Alert(type);
@@ -62,7 +77,10 @@ public class RegisterController {
         alert.setContentText(content);
         alert.showAndWait();
     }
-
+/**
+ * Handles the register button click event.
+ * @param event The event object that triggered this method.
+ */
     @FXML
     private void registerBtnHandler(ActionEvent event) {
         Stage secondaryStage = new Stage();
@@ -105,6 +123,11 @@ public class RegisterController {
             e.printStackTrace();
         }
     }
+    
+    /**
+ * Handles the back button click event.
+ * @param event The event object that triggered this method.
+ */
 
     @FXML
     private void backLoginBtnHandler(ActionEvent event) {

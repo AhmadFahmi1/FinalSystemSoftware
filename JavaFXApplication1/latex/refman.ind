@@ -1,0 +1,478 @@
+\begin{theindex}
+
+  \item {addDataToDB}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{13}
+
+  \indexspace
+
+  \item {backButton}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{19}
+  \item {backLoginBtn}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{32}
+  \item {backLoginBtnHandler}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{30}
+
+  \indexspace
+
+  \item {characters}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{16}
+  \item {clearOutput}
+    \subitem {com.mycompany.javafxapplication1.TerminalEmulatorController}, 
+		\hyperpage{36}
+  \item {com}, \hyperpage{9}
+  \item {com.mycompany}, \hyperpage{9}
+  \item {com.mycompany.javafxapplication1}, \hyperpage{9}
+  \item {com.mycompany.javafxapplication1.App}, \hyperpage{11}
+    \subitem {main}, \hyperpage{12}
+    \subitem {start}, \hyperpage{12}
+  \item {com.mycompany.javafxapplication1.DB}, \hyperpage{12}
+    \subitem {addDataToDB}, \hyperpage{13}
+    \subitem {characters}, \hyperpage{16}
+    \subitem {createTable}, \hyperpage{14}
+    \subitem {dataBaseName}, \hyperpage{16}
+    \subitem {dataBaseTableName}, \hyperpage{16}
+    \subitem {fileName}, \hyperpage{16}
+    \subitem {generateSecurePassword}, \hyperpage{14}
+    \subitem {getDataFromTable}, \hyperpage{14}
+    \subitem {getSaltvalue}, \hyperpage{14}
+    \subitem {getTableName}, \hyperpage{14}
+    \subitem {hash}, \hyperpage{15}
+    \subitem {iterations}, \hyperpage{16}
+    \subitem {keylength}, \hyperpage{16}
+    \subitem {log}, \hyperpage{15}
+    \subitem {random}, \hyperpage{17}
+    \subitem {saltValue}, \hyperpage{17}
+    \subitem {timeout}, \hyperpage{17}
+    \subitem {validateUser}, \hyperpage{15}
+  \item {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{17}
+    \subitem {backButton}, \hyperpage{19}
+    \subitem {confirmNewPasswordField}, \hyperpage{19}
+    \subitem {currentUsername}, \hyperpage{19}
+    \subitem {database}, \hyperpage{19}
+    \subitem {db}, \hyperpage{19}
+    \subitem {deleteButton}, \hyperpage{19}
+    \subitem {initialize}, \hyperpage{18}
+    \subitem {loader}, \hyperpage{20}
+    \subitem {newPasswordField}, \hyperpage{20}
+    \subitem {root}, \hyperpage{20}
+    \subitem {saveButton}, \hyperpage{20}
+    \subitem {setCurrentUsername}, \hyperpage{18}
+    \subitem {usernameField}, \hyperpage{20}
+  \item {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{21}
+    \subitem {containerIps}, \hyperpage{26}
+    \subitem {containerNamesToIpMap}, \hyperpage{26}
+    \subitem {copyFile}, \hyperpage{22}
+    \subitem {createNewFile}, \hyperpage{22}
+    \subitem {deleteChunkFromContainer}, \hyperpage{22}
+    \subitem {deleteFile}, \hyperpage{23}
+    \subitem {downloadChunkFromContainer}, \hyperpage{23}
+    \subitem {downloadFile}, \hyperpage{23}
+    \subitem {downloadFileButton}, \hyperpage{26}
+    \subitem {downloadFileFromContainer}, \hyperpage{23}
+    \subitem {eraseFileAfter30Days}, \hyperpage{24}
+    \subitem {fileChooser}, \hyperpage{27}
+    \subitem {fileListView}, \hyperpage{27}
+    \subitem {fileNameToLocalPathMap}, \hyperpage{27}
+    \subitem {getContainerIpByIndex}, \hyperpage{24}
+    \subitem {initialize}, \hyperpage{24}
+    \subitem {loadFileList}, \hyperpage{24}
+    \subitem {mergeChunks}, \hyperpage{24}
+    \subitem {moveChunkToDeletedFilesFolder}, \hyperpage{24}
+    \subitem {openFile}, \hyperpage{25}
+    \subitem {refreshFileList}, \hyperpage{25}
+    \subitem {renameChunkInContainer}, \hyperpage{25}
+    \subitem {renameFile}, \hyperpage{25}
+    \subitem {showErrorAlert}, \hyperpage{25}
+    \subitem {splitFile}, \hyperpage{26}
+    \subitem {uploadChunkToContainer}, \hyperpage{26}
+    \subitem {uploadFile}, \hyperpage{26}
+    \subitem {uploadFileButton}, \hyperpage{27}
+  \item {com.mycompany.javafxapplication1.PrimaryController}, 
+		\hyperpage{27}
+    \subitem {dialogue}, \hyperpage{28}
+    \subitem {passPasswordField}, \hyperpage{29}
+    \subitem {registerBtn}, \hyperpage{29}
+    \subitem {registerBtnHandler}, \hyperpage{28}
+    \subitem {switchToSecondary}, \hyperpage{29}
+    \subitem {userTextField}, \hyperpage{29}
+  \item {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{30}
+    \subitem {backLoginBtn}, \hyperpage{32}
+    \subitem {backLoginBtnHandler}, \hyperpage{30}
+    \subitem {displayAlert}, \hyperpage{31}
+    \subitem {fileText}, \hyperpage{32}
+    \subitem {isPasswordValid}, \hyperpage{31}
+    \subitem {passPasswordField}, \hyperpage{32}
+    \subitem {registerBtn}, \hyperpage{32}
+    \subitem {registerBtnHandler}, \hyperpage{31}
+    \subitem {rePassPasswordField}, \hyperpage{32}
+    \subitem {selectBtn}, \hyperpage{32}
+    \subitem {userTextField}, \hyperpage{32}
+  \item {com.mycompany.javafxapplication1.SecondaryController}, 
+		\hyperpage{33}
+    \subitem {logout}, \hyperpage{34}
+    \subitem {logoutBtn}, \hyperpage{35}
+    \subitem {openEditProfile}, \hyperpage{34}
+    \subitem {openfilehand}, \hyperpage{34}
+    \subitem {openTerminal}, \hyperpage{34}
+    \subitem {terminalBtn}, \hyperpage{35}
+  \item {com.mycompany.javafxapplication1.TerminalEmulatorController}, 
+		\hyperpage{35}
+    \subitem {clearOutput}, \hyperpage{36}
+    \subitem {commandTextArea}, \hyperpage{37}
+    \subitem {containerComboBox}, \hyperpage{37}
+    \subitem {containerIdsToIpMap}, \hyperpage{37}
+    \subitem {executeCommand}, \hyperpage{36}
+    \subitem {initialize}, \hyperpage{36}
+    \subitem {outputTextArea}, \hyperpage{37}
+  \item {com.mycompany.javafxapplication1.User}, \hyperpage{37}
+    \subitem {getPass}, \hyperpage{38}
+    \subitem {getUser}, \hyperpage{38}
+    \subitem {pass}, \hyperpage{39}
+    \subitem {setPass}, \hyperpage{38}
+    \subitem {setUser}, \hyperpage{38}
+    \subitem {user}, \hyperpage{39}
+  \item {com.mycompany.javafxapplication1.UserID}, \hyperpage{39}
+    \subitem {getInstance}, \hyperpage{40}
+    \subitem {getLoggedInID}, \hyperpage{40}
+    \subitem {instance}, \hyperpage{41}
+    \subitem {loggedInID}, \hyperpage{41}
+    \subitem {logOut}, \hyperpage{40}
+    \subitem {setLoggedInID}, \hyperpage{40}
+    \subitem {UserID}, \hyperpage{40}
+  \item {commandTextArea}
+    \subitem {com.mycompany.javafxapplication1.TerminalEmulatorController}, 
+		\hyperpage{37}
+  \item {confirmNewPasswordField}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{19}
+  \item {containerComboBox}
+    \subitem {com.mycompany.javafxapplication1.TerminalEmulatorController}, 
+		\hyperpage{37}
+  \item {containerIdsToIpMap}
+    \subitem {com.mycompany.javafxapplication1.TerminalEmulatorController}, 
+		\hyperpage{37}
+  \item {containerIps}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{26}
+  \item {containerNamesToIpMap}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{26}
+  \item {copyFile}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{22}
+  \item {createNewFile}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{22}
+  \item {createTable}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{14}
+  \item {currentUsername}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{19}
+
+  \indexspace
+
+  \item {database}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{19}
+  \item {dataBaseName}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{16}
+  \item {dataBaseTableName}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{16}
+  \item {db}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{19}
+  \item {deleteButton}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{19}
+  \item {deleteChunkFromContainer}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{22}
+  \item {deleteFile}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{23}
+  \item {dialogue}
+    \subitem {com.mycompany.javafxapplication1.PrimaryController}, 
+		\hyperpage{28}
+  \item {displayAlert}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{31}
+  \item {downloadChunkFromContainer}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{23}
+  \item {downloadFile}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{23}
+  \item {downloadFileButton}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{26}
+  \item {downloadFileFromContainer}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{23}
+
+  \indexspace
+
+  \item {eraseFileAfter30Days}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{24}
+  \item {executeCommand}
+    \subitem {com.mycompany.javafxapplication1.TerminalEmulatorController}, 
+		\hyperpage{36}
+
+  \indexspace
+
+  \item {fileChooser}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{27}
+  \item {fileListView}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{27}
+  \item {fileName}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{16}
+  \item {fileNameToLocalPathMap}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{27}
+  \item {fileText}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{32}
+
+  \indexspace
+
+  \item {generateSecurePassword}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{14}
+  \item {getContainerIpByIndex}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{24}
+  \item {getDataFromTable}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{14}
+  \item {getInstance}
+    \subitem {com.mycompany.javafxapplication1.UserID}, \hyperpage{40}
+  \item {getLoggedInID}
+    \subitem {com.mycompany.javafxapplication1.UserID}, \hyperpage{40}
+  \item {getPass}
+    \subitem {com.mycompany.javafxapplication1.User}, \hyperpage{38}
+  \item {getSaltvalue}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{14}
+  \item {getTableName}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{14}
+  \item {getUser}
+    \subitem {com.mycompany.javafxapplication1.User}, \hyperpage{38}
+
+  \indexspace
+
+  \item {hash}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{15}
+
+  \indexspace
+
+  \item {initialize}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{18}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{24}
+    \subitem {com.mycompany.javafxapplication1.TerminalEmulatorController}, 
+		\hyperpage{36}
+  \item {instance}
+    \subitem {com.mycompany.javafxapplication1.UserID}, \hyperpage{41}
+  \item {isPasswordValid}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{31}
+  \item {iterations}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{16}
+
+  \indexspace
+
+  \item {keylength}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{16}
+
+  \indexspace
+
+  \item {loader}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{20}
+  \item {loadFileList}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{24}
+  \item {log}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{15}
+  \item {loggedInID}
+    \subitem {com.mycompany.javafxapplication1.UserID}, \hyperpage{41}
+  \item {logOut}
+    \subitem {com.mycompany.javafxapplication1.UserID}, \hyperpage{40}
+  \item {logout}
+    \subitem {com.mycompany.javafxapplication1.SecondaryController}, 
+		\hyperpage{34}
+  \item {logoutBtn}
+    \subitem {com.mycompany.javafxapplication1.SecondaryController}, 
+		\hyperpage{35}
+
+  \indexspace
+
+  \item {main}
+    \subitem {com.mycompany.javafxapplication1.App}, \hyperpage{12}
+  \item {mergeChunks}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{24}
+  \item {moveChunkToDeletedFilesFolder}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{24}
+
+  \indexspace
+
+  \item {newPasswordField}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{20}
+
+  \indexspace
+
+  \item {openEditProfile}
+    \subitem {com.mycompany.javafxapplication1.SecondaryController}, 
+		\hyperpage{34}
+  \item {openFile}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{25}
+  \item {openfilehand}
+    \subitem {com.mycompany.javafxapplication1.SecondaryController}, 
+		\hyperpage{34}
+  \item {openTerminal}
+    \subitem {com.mycompany.javafxapplication1.SecondaryController}, 
+		\hyperpage{34}
+  \item {outputTextArea}
+    \subitem {com.mycompany.javafxapplication1.TerminalEmulatorController}, 
+		\hyperpage{37}
+
+  \indexspace
+
+  \item {pass}
+    \subitem {com.mycompany.javafxapplication1.User}, \hyperpage{39}
+  \item {passPasswordField}
+    \subitem {com.mycompany.javafxapplication1.PrimaryController}, 
+		\hyperpage{29}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{32}
+
+  \indexspace
+
+  \item {random}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{17}
+  \item {refreshFileList}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{25}
+  \item {registerBtn}
+    \subitem {com.mycompany.javafxapplication1.PrimaryController}, 
+		\hyperpage{29}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{32}
+  \item {registerBtnHandler}
+    \subitem {com.mycompany.javafxapplication1.PrimaryController}, 
+		\hyperpage{28}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{31}
+  \item {renameChunkInContainer}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{25}
+  \item {renameFile}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{25}
+  \item {rePassPasswordField}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{32}
+  \item {root}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{20}
+
+  \indexspace
+
+  \item {saltValue}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{17}
+  \item {saveButton}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{20}
+  \item {selectBtn}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{32}
+  \item {setCurrentUsername}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{18}
+  \item {setLoggedInID}
+    \subitem {com.mycompany.javafxapplication1.UserID}, \hyperpage{40}
+  \item {setPass}
+    \subitem {com.mycompany.javafxapplication1.User}, \hyperpage{38}
+  \item {setUser}
+    \subitem {com.mycompany.javafxapplication1.User}, \hyperpage{38}
+  \item {showErrorAlert}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{25}
+  \item {splitFile}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{26}
+  \item {src/main/java/com/mycompany/javafxapplication1/App.java}, 
+		\hyperpage{43}
+  \item {src/main/java/com/mycompany/javafxapplication1/DB.java}, 
+		\hyperpage{43}
+  \item {src/main/java/com/mycompany/javafxapplication1/EditProfileController.java}, 
+		\hyperpage{43}
+  \item {src/main/java/com/mycompany/javafxapplication1/FileHandlingController.java}, 
+		\hyperpage{44}
+  \item {src/main/java/com/mycompany/javafxapplication1/PrimaryController.java}, 
+		\hyperpage{45}
+  \item {src/main/java/com/mycompany/javafxapplication1/RegisterController.java}, 
+		\hyperpage{45}
+  \item {src/main/java/com/mycompany/javafxapplication1/SecondaryController.java}, 
+		\hyperpage{45}
+  \item {src/main/java/com/mycompany/javafxapplication1/TerminalEmulatorController.java}, 
+		\hyperpage{46}
+  \item {src/main/java/com/mycompany/javafxapplication1/User.java}, 
+		\hyperpage{46}
+  \item {src/main/java/com/mycompany/javafxapplication1/UserID.java}, 
+		\hyperpage{46}
+  \item {src/main/java/module-\/info.java}, \hyperpage{46}
+  \item {start}
+    \subitem {com.mycompany.javafxapplication1.App}, \hyperpage{12}
+  \item {switchToSecondary}
+    \subitem {com.mycompany.javafxapplication1.PrimaryController}, 
+		\hyperpage{29}
+
+  \indexspace
+
+  \item {terminalBtn}
+    \subitem {com.mycompany.javafxapplication1.SecondaryController}, 
+		\hyperpage{35}
+  \item {timeout}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{17}
+
+  \indexspace
+
+  \item {uploadChunkToContainer}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{26}
+  \item {uploadFile}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{26}
+  \item {uploadFileButton}
+    \subitem {com.mycompany.javafxapplication1.FileHandlingController}, 
+		\hyperpage{27}
+  \item {user}
+    \subitem {com.mycompany.javafxapplication1.User}, \hyperpage{39}
+  \item {UserID}
+    \subitem {com.mycompany.javafxapplication1.UserID}, \hyperpage{40}
+  \item {usernameField}
+    \subitem {com.mycompany.javafxapplication1.EditProfileController}, 
+		\hyperpage{20}
+  \item {userTextField}
+    \subitem {com.mycompany.javafxapplication1.PrimaryController}, 
+		\hyperpage{29}
+    \subitem {com.mycompany.javafxapplication1.RegisterController}, 
+		\hyperpage{32}
+
+  \indexspace
+
+  \item {validateUser}
+    \subitem {com.mycompany.javafxapplication1.DB}, \hyperpage{15}
+
+\end{theindex}

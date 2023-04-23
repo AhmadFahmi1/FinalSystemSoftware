@@ -1,9 +1,12 @@
-package com.mycompany.javafxapplication1;
+/**
 
+    *The TerminalEmulatorController class represents a controller for a simple terminal emulator application.
+    *This class handles the user's input commands and displays the output of the command executed inside a container.
+    **/
+package com.mycompany.javafxapplication1;
 import javafx.fxml.FXML;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.TextArea;
-
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
@@ -16,6 +19,10 @@ public class TerminalEmulatorController {
     @FXML private TextArea outputTextArea;
 
     private Map<String, String> containerIdsToIpMap = new HashMap<>();
+    
+    /**
+    * This method initializes the containerComboBox with container names and their IPs.
+    */
 
     @FXML
     public void initialize() {
@@ -27,6 +34,11 @@ public class TerminalEmulatorController {
 
         containerComboBox.getItems().addAll(containerIdsToIpMap.keySet());
     }
+    
+    /**
+    * This method executes the command entered by the user inside the selected container.
+    * If the command is invalid, an error message is displayed.
+    */
 
     @FXML
     private void executeCommand() {
@@ -70,7 +82,9 @@ public class TerminalEmulatorController {
             e.printStackTrace();
         }
     }
-
+    /**
+     * This method clears the outputTextArea.
+     */
     @FXML
     private void clearOutput() {
         outputTextArea.clear();

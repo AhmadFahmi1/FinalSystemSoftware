@@ -1,0 +1,172 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\contentsline {chapter}{\numberline {1}Namespace Index}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Packages}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}Hierarchical Index}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Class Hierarchy}{3}{section.2.1}%
+\contentsline {chapter}{\numberline {3}Class Index}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Class List}{5}{section.3.1}%
+\contentsline {chapter}{\numberline {4}File Index}{7}{chapter.4}%
+\contentsline {section}{\numberline {4.1}File List}{7}{section.4.1}%
+\contentsline {chapter}{\numberline {5}Namespace Documentation}{9}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Package com}{9}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Package com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany}{9}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Package com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1}{9}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Detailed Description}{10}{subsection.5.3.1}%
+\contentsline {chapter}{\numberline {6}Class Documentation}{11}{chapter.6}%
+\contentsline {section}{\numberline {6.1}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}App Class Reference}{11}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Detailed Description}{12}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Member Function Documentation}{12}{subsection.6.1.2}%
+\contentsline {subsubsection}{\numberline {6.1.2.1}main()}{12}{subsubsection.6.1.2.1}%
+\contentsline {subsubsection}{\numberline {6.1.2.2}start()}{12}{subsubsection.6.1.2.2}%
+\contentsline {section}{\numberline {6.2}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}DB Class Reference}{12}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Detailed Description}{13}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Member Function Documentation}{13}{subsection.6.2.2}%
+\contentsline {subsubsection}{\numberline {6.2.2.1}addDataToDB()}{13}{subsubsection.6.2.2.1}%
+\contentsline {subsubsection}{\numberline {6.2.2.2}createTable()}{14}{subsubsection.6.2.2.2}%
+\contentsline {subsubsection}{\numberline {6.2.2.3}generateSecurePassword()}{14}{subsubsection.6.2.2.3}%
+\contentsline {subsubsection}{\numberline {6.2.2.4}getDataFromTable()}{14}{subsubsection.6.2.2.4}%
+\contentsline {subsubsection}{\numberline {6.2.2.5}getSaltvalue()}{14}{subsubsection.6.2.2.5}%
+\contentsline {subsubsection}{\numberline {6.2.2.6}getTableName()}{15}{subsubsection.6.2.2.6}%
+\contentsline {subsubsection}{\numberline {6.2.2.7}hash()}{15}{subsubsection.6.2.2.7}%
+\contentsline {subsubsection}{\numberline {6.2.2.8}log()}{15}{subsubsection.6.2.2.8}%
+\contentsline {subsubsection}{\numberline {6.2.2.9}validateUser()}{15}{subsubsection.6.2.2.9}%
+\contentsline {subsection}{\numberline {6.2.3}Member Data Documentation}{16}{subsection.6.2.3}%
+\contentsline {subsubsection}{\numberline {6.2.3.1}characters}{16}{subsubsection.6.2.3.1}%
+\contentsline {subsubsection}{\numberline {6.2.3.2}dataBaseName}{16}{subsubsection.6.2.3.2}%
+\contentsline {subsubsection}{\numberline {6.2.3.3}dataBaseTableName}{16}{subsubsection.6.2.3.3}%
+\contentsline {subsubsection}{\numberline {6.2.3.4}fileName}{16}{subsubsection.6.2.3.4}%
+\contentsline {subsubsection}{\numberline {6.2.3.5}iterations}{16}{subsubsection.6.2.3.5}%
+\contentsline {subsubsection}{\numberline {6.2.3.6}keylength}{17}{subsubsection.6.2.3.6}%
+\contentsline {subsubsection}{\numberline {6.2.3.7}random}{17}{subsubsection.6.2.3.7}%
+\contentsline {subsubsection}{\numberline {6.2.3.8}saltValue}{17}{subsubsection.6.2.3.8}%
+\contentsline {subsubsection}{\numberline {6.2.3.9}timeout}{17}{subsubsection.6.2.3.9}%
+\contentsline {section}{\numberline {6.3}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Edit\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Profile\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller Class Reference}{17}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Detailed Description}{18}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Member Function Documentation}{18}{subsection.6.3.2}%
+\contentsline {subsubsection}{\numberline {6.3.2.1}initialize()}{18}{subsubsection.6.3.2.1}%
+\contentsline {subsubsection}{\numberline {6.3.2.2}setCurrentUsername()}{18}{subsubsection.6.3.2.2}%
+\contentsline {subsection}{\numberline {6.3.3}Member Data Documentation}{19}{subsection.6.3.3}%
+\contentsline {subsubsection}{\numberline {6.3.3.1}backButton}{19}{subsubsection.6.3.3.1}%
+\contentsline {subsubsection}{\numberline {6.3.3.2}confirmNewPasswordField}{19}{subsubsection.6.3.3.2}%
+\contentsline {subsubsection}{\numberline {6.3.3.3}currentUsername}{19}{subsubsection.6.3.3.3}%
+\contentsline {subsubsection}{\numberline {6.3.3.4}database}{19}{subsubsection.6.3.3.4}%
+\contentsline {subsubsection}{\numberline {6.3.3.5}db}{19}{subsubsection.6.3.3.5}%
+\contentsline {subsubsection}{\numberline {6.3.3.6}deleteButton}{20}{subsubsection.6.3.3.6}%
+\contentsline {subsubsection}{\numberline {6.3.3.7}loader}{20}{subsubsection.6.3.3.7}%
+\contentsline {subsubsection}{\numberline {6.3.3.8}newPasswordField}{20}{subsubsection.6.3.3.8}%
+\contentsline {subsubsection}{\numberline {6.3.3.9}root}{20}{subsubsection.6.3.3.9}%
+\contentsline {subsubsection}{\numberline {6.3.3.10}saveButton}{20}{subsubsection.6.3.3.10}%
+\contentsline {subsubsection}{\numberline {6.3.3.11}usernameField}{20}{subsubsection.6.3.3.11}%
+\contentsline {section}{\numberline {6.4}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}File\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Handling\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller Class Reference}{21}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detailed Description}{22}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Member Function Documentation}{22}{subsection.6.4.2}%
+\contentsline {subsubsection}{\numberline {6.4.2.1}copyFile()}{22}{subsubsection.6.4.2.1}%
+\contentsline {subsubsection}{\numberline {6.4.2.2}createNewFile()}{22}{subsubsection.6.4.2.2}%
+\contentsline {subsubsection}{\numberline {6.4.2.3}deleteChunkFromContainer()}{22}{subsubsection.6.4.2.3}%
+\contentsline {subsubsection}{\numberline {6.4.2.4}deleteFile()}{23}{subsubsection.6.4.2.4}%
+\contentsline {subsubsection}{\numberline {6.4.2.5}downloadChunkFromContainer()}{23}{subsubsection.6.4.2.5}%
+\contentsline {subsubsection}{\numberline {6.4.2.6}downloadFile()}{23}{subsubsection.6.4.2.6}%
+\contentsline {subsubsection}{\numberline {6.4.2.7}downloadFileFromContainer()}{23}{subsubsection.6.4.2.7}%
+\contentsline {subsubsection}{\numberline {6.4.2.8}eraseFileAfter30Days()}{24}{subsubsection.6.4.2.8}%
+\contentsline {subsubsection}{\numberline {6.4.2.9}getContainerIpByIndex()}{24}{subsubsection.6.4.2.9}%
+\contentsline {subsubsection}{\numberline {6.4.2.10}initialize()}{24}{subsubsection.6.4.2.10}%
+\contentsline {subsubsection}{\numberline {6.4.2.11}loadFileList()}{24}{subsubsection.6.4.2.11}%
+\contentsline {subsubsection}{\numberline {6.4.2.12}mergeChunks()}{24}{subsubsection.6.4.2.12}%
+\contentsline {subsubsection}{\numberline {6.4.2.13}moveChunkToDeletedFilesFolder()}{24}{subsubsection.6.4.2.13}%
+\contentsline {subsubsection}{\numberline {6.4.2.14}openFile()}{25}{subsubsection.6.4.2.14}%
+\contentsline {subsubsection}{\numberline {6.4.2.15}refreshFileList()}{25}{subsubsection.6.4.2.15}%
+\contentsline {subsubsection}{\numberline {6.4.2.16}renameChunkInContainer()}{25}{subsubsection.6.4.2.16}%
+\contentsline {subsubsection}{\numberline {6.4.2.17}renameFile()}{25}{subsubsection.6.4.2.17}%
+\contentsline {subsubsection}{\numberline {6.4.2.18}showErrorAlert()}{25}{subsubsection.6.4.2.18}%
+\contentsline {subsubsection}{\numberline {6.4.2.19}splitFile()}{26}{subsubsection.6.4.2.19}%
+\contentsline {subsubsection}{\numberline {6.4.2.20}uploadChunkToContainer()}{26}{subsubsection.6.4.2.20}%
+\contentsline {subsubsection}{\numberline {6.4.2.21}uploadFile()}{26}{subsubsection.6.4.2.21}%
+\contentsline {subsection}{\numberline {6.4.3}Member Data Documentation}{26}{subsection.6.4.3}%
+\contentsline {subsubsection}{\numberline {6.4.3.1}containerIps}{26}{subsubsection.6.4.3.1}%
+\contentsline {subsubsection}{\numberline {6.4.3.2}containerNamesToIpMap}{26}{subsubsection.6.4.3.2}%
+\contentsline {subsubsection}{\numberline {6.4.3.3}downloadFileButton}{27}{subsubsection.6.4.3.3}%
+\contentsline {subsubsection}{\numberline {6.4.3.4}fileChooser}{27}{subsubsection.6.4.3.4}%
+\contentsline {subsubsection}{\numberline {6.4.3.5}fileListView}{27}{subsubsection.6.4.3.5}%
+\contentsline {subsubsection}{\numberline {6.4.3.6}fileNameToLocalPathMap}{27}{subsubsection.6.4.3.6}%
+\contentsline {subsubsection}{\numberline {6.4.3.7}uploadFileButton}{27}{subsubsection.6.4.3.7}%
+\contentsline {section}{\numberline {6.5}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Primary\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller Class Reference}{27}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}Detailed Description}{28}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}Member Function Documentation}{28}{subsection.6.5.2}%
+\contentsline {subsubsection}{\numberline {6.5.2.1}dialogue()}{28}{subsubsection.6.5.2.1}%
+\contentsline {subsubsection}{\numberline {6.5.2.2}registerBtnHandler()}{28}{subsubsection.6.5.2.2}%
+\contentsline {subsubsection}{\numberline {6.5.2.3}switchToSecondary()}{29}{subsubsection.6.5.2.3}%
+\contentsline {subsection}{\numberline {6.5.3}Member Data Documentation}{29}{subsection.6.5.3}%
+\contentsline {subsubsection}{\numberline {6.5.3.1}passPasswordField}{29}{subsubsection.6.5.3.1}%
+\contentsline {subsubsection}{\numberline {6.5.3.2}registerBtn}{29}{subsubsection.6.5.3.2}%
+\contentsline {subsubsection}{\numberline {6.5.3.3}userTextField}{29}{subsubsection.6.5.3.3}%
+\contentsline {section}{\numberline {6.6}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Register\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller Class Reference}{30}{section.6.6}%
+\contentsline {subsection}{\numberline {6.6.1}Member Function Documentation}{30}{subsection.6.6.1}%
+\contentsline {subsubsection}{\numberline {6.6.1.1}backLoginBtnHandler()}{30}{subsubsection.6.6.1.1}%
+\contentsline {subsubsection}{\numberline {6.6.1.2}displayAlert()}{31}{subsubsection.6.6.1.2}%
+\contentsline {subsubsection}{\numberline {6.6.1.3}isPasswordValid()}{31}{subsubsection.6.6.1.3}%
+\contentsline {subsubsection}{\numberline {6.6.1.4}registerBtnHandler()}{31}{subsubsection.6.6.1.4}%
+\contentsline {subsection}{\numberline {6.6.2}Member Data Documentation}{32}{subsection.6.6.2}%
+\contentsline {subsubsection}{\numberline {6.6.2.1}backLoginBtn}{32}{subsubsection.6.6.2.1}%
+\contentsline {subsubsection}{\numberline {6.6.2.2}fileText}{32}{subsubsection.6.6.2.2}%
+\contentsline {subsubsection}{\numberline {6.6.2.3}passPasswordField}{32}{subsubsection.6.6.2.3}%
+\contentsline {subsubsection}{\numberline {6.6.2.4}registerBtn}{32}{subsubsection.6.6.2.4}%
+\contentsline {subsubsection}{\numberline {6.6.2.5}rePassPasswordField}{32}{subsubsection.6.6.2.5}%
+\contentsline {subsubsection}{\numberline {6.6.2.6}selectBtn}{32}{subsubsection.6.6.2.6}%
+\contentsline {subsubsection}{\numberline {6.6.2.7}userTextField}{33}{subsubsection.6.6.2.7}%
+\contentsline {section}{\numberline {6.7}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Secondary\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller Class Reference}{33}{section.6.7}%
+\contentsline {subsection}{\numberline {6.7.1}Member Function Documentation}{34}{subsection.6.7.1}%
+\contentsline {subsubsection}{\numberline {6.7.1.1}logout()}{34}{subsubsection.6.7.1.1}%
+\contentsline {subsubsection}{\numberline {6.7.1.2}openEditProfile()}{34}{subsubsection.6.7.1.2}%
+\contentsline {subsubsection}{\numberline {6.7.1.3}openfilehand()}{34}{subsubsection.6.7.1.3}%
+\contentsline {subsubsection}{\numberline {6.7.1.4}openTerminal()}{34}{subsubsection.6.7.1.4}%
+\contentsline {subsection}{\numberline {6.7.2}Member Data Documentation}{35}{subsection.6.7.2}%
+\contentsline {subsubsection}{\numberline {6.7.2.1}logoutBtn}{35}{subsubsection.6.7.2.1}%
+\contentsline {subsubsection}{\numberline {6.7.2.2}terminalBtn}{35}{subsubsection.6.7.2.2}%
+\contentsline {section}{\numberline {6.8}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Terminal\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Emulator\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller Class Reference}{35}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}Member Function Documentation}{36}{subsection.6.8.1}%
+\contentsline {subsubsection}{\numberline {6.8.1.1}clearOutput()}{36}{subsubsection.6.8.1.1}%
+\contentsline {subsubsection}{\numberline {6.8.1.2}executeCommand()}{36}{subsubsection.6.8.1.2}%
+\contentsline {subsubsection}{\numberline {6.8.1.3}initialize()}{36}{subsubsection.6.8.1.3}%
+\contentsline {subsection}{\numberline {6.8.2}Member Data Documentation}{37}{subsection.6.8.2}%
+\contentsline {subsubsection}{\numberline {6.8.2.1}commandTextArea}{37}{subsubsection.6.8.2.1}%
+\contentsline {subsubsection}{\numberline {6.8.2.2}containerComboBox}{37}{subsubsection.6.8.2.2}%
+\contentsline {subsubsection}{\numberline {6.8.2.3}containerIdsToIpMap}{37}{subsubsection.6.8.2.3}%
+\contentsline {subsubsection}{\numberline {6.8.2.4}outputTextArea}{37}{subsubsection.6.8.2.4}%
+\contentsline {section}{\numberline {6.9}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}User Class Reference}{37}{section.6.9}%
+\contentsline {subsection}{\numberline {6.9.1}Detailed Description}{38}{subsection.6.9.1}%
+\contentsline {subsection}{\numberline {6.9.2}Member Function Documentation}{38}{subsection.6.9.2}%
+\contentsline {subsubsection}{\numberline {6.9.2.1}getPass()}{38}{subsubsection.6.9.2.1}%
+\contentsline {subsubsection}{\numberline {6.9.2.2}getUser()}{38}{subsubsection.6.9.2.2}%
+\contentsline {subsubsection}{\numberline {6.9.2.3}setPass()}{38}{subsubsection.6.9.2.3}%
+\contentsline {subsubsection}{\numberline {6.9.2.4}setUser()}{38}{subsubsection.6.9.2.4}%
+\contentsline {subsection}{\numberline {6.9.3}Member Data Documentation}{39}{subsection.6.9.3}%
+\contentsline {subsubsection}{\numberline {6.9.3.1}pass}{39}{subsubsection.6.9.3.1}%
+\contentsline {subsubsection}{\numberline {6.9.3.2}user}{39}{subsubsection.6.9.3.2}%
+\contentsline {section}{\numberline {6.10}com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}javafxapplication1.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}User\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}ID Class Reference}{39}{section.6.10}%
+\contentsline {subsection}{\numberline {6.10.1}Detailed Description}{40}{subsection.6.10.1}%
+\contentsline {subsection}{\numberline {6.10.2}Constructor \& Destructor Documentation}{40}{subsection.6.10.2}%
+\contentsline {subsubsection}{\numberline {6.10.2.1}UserID()}{40}{subsubsection.6.10.2.1}%
+\contentsline {subsection}{\numberline {6.10.3}Member Function Documentation}{40}{subsection.6.10.3}%
+\contentsline {subsubsection}{\numberline {6.10.3.1}getInstance()}{40}{subsubsection.6.10.3.1}%
+\contentsline {subsubsection}{\numberline {6.10.3.2}getLoggedInID()}{40}{subsubsection.6.10.3.2}%
+\contentsline {subsubsection}{\numberline {6.10.3.3}logOut()}{40}{subsubsection.6.10.3.3}%
+\contentsline {subsubsection}{\numberline {6.10.3.4}setLoggedInID()}{41}{subsubsection.6.10.3.4}%
+\contentsline {subsection}{\numberline {6.10.4}Member Data Documentation}{41}{subsection.6.10.4}%
+\contentsline {subsubsection}{\numberline {6.10.4.1}instance}{41}{subsubsection.6.10.4.1}%
+\contentsline {subsubsection}{\numberline {6.10.4.2}loggedInID}{41}{subsubsection.6.10.4.2}%
+\contentsline {chapter}{\numberline {7}File Documentation}{43}{chapter.7}%
+\contentsline {section}{\numberline {7.1}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}App.java File Reference}{43}{section.7.1}%
+\contentsline {section}{\numberline {7.2}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}DB.java File Reference}{43}{section.7.2}%
+\contentsline {section}{\numberline {7.3}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Edit\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Profile\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller.java File Reference}{43}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Detailed Description}{44}{subsection.7.3.1}%
+\contentsline {section}{\numberline {7.4}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}File\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Handling\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller.java File Reference}{44}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}Detailed Description}{44}{subsection.7.4.1}%
+\contentsline {section}{\numberline {7.5}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Primary\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller.java File Reference}{45}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Detailed Description}{45}{subsection.7.5.1}%
+\contentsline {section}{\numberline {7.6}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Register\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller.java File Reference}{45}{section.7.6}%
+\contentsline {section}{\numberline {7.7}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Secondary\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller.java File Reference}{45}{section.7.7}%
+\contentsline {section}{\numberline {7.8}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Terminal\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Emulator\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller.java File Reference}{46}{section.7.8}%
+\contentsline {section}{\numberline {7.9}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}User.java File Reference}{46}{section.7.9}%
+\contentsline {section}{\numberline {7.10}src/main/java/com/mycompany/javafxapplication1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}User\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}ID.java File Reference}{46}{section.7.10}%
+\contentsline {section}{\numberline {7.11}src/main/java/module-\/info.java File Reference}{46}{section.7.11}%
+\contentsline {chapter}{Index}{47}{section*.62}%

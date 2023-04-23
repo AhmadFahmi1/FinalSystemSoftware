@@ -19,7 +19,7 @@
        <Button fx:id="createFileButton" onAction="#createNewFile" text="Create New File" />
        <Button fx:id="deleteFileButton" onAction="#deleteFile" text="Delete File" />
        <Button fx:id="renameFileButton" onAction="#renameFile" text="Rename File" />
-       <Button fx:id="moveFileButton" onAction="#moveFile" text="Move File" />
+       <!--<Button fx:id="moveFileButton" onAction="#moveFile" text="Move File" />-->
        <Button fx:id="copyFileButton" onAction="#copyFile" text="Copy File" />
        <Button fx:id="refreshButton" onAction="#refreshFileList" text="Refresh" />
    </HBox>

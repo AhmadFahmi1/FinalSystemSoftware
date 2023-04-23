@@ -203,7 +203,10 @@ public class DB {
 
         return flag;
     }
-
+       /**
+     * @brief gets the salt value
+     * @return string after the the salt
+     */
     private String getSaltvalue(int length) {
         StringBuilder finalval = new StringBuilder(length);
 
@@ -214,7 +217,11 @@ public class DB {
         return new String(finalval);
     }
 
-    /* Method to generate the hash value */
+
+    /**
+     * @brief Method to generate the hash value 
+     * @return hashed pass
+     */
     private byte[] hash(char[] password, byte[] salt) throws InvalidKeySpecException {
         PBEKeySpec spec = new PBEKeySpec(password, salt, iterations, keylength);
         Arrays.fill(password, Character.MIN_VALUE);
@@ -227,7 +234,10 @@ public class DB {
             spec.clearPassword();
         }
     }
-
+    /**
+     * @brief generates a secure pass
+     * @return the secure pass
+     */
     public String generateSecurePassword(String password) throws InvalidKeySpecException {
         String finalval = null;
 
