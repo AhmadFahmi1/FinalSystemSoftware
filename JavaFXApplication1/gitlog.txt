@@ -1,0 +1,53 @@
+commit 89d271a682c74e34a7d2a7a461348c9c67bfb811
+Author: Ahmad Fahmi T0322883 <T0322883@my.ntu.ac.uk>
+Date:   Sun Apr 23 19:30:04 2023 +0000
+
+    final commit , ahmad fahmi
+
+commit e847d41100aab6831dba7175b14338fc0cb07e07
+Author: Ahmad Fahmi T0322883 <T0322883@my.ntu.ac.uk>
+Date:   Sun Apr 23 15:20:18 2023 +0000
+
+    file handling v3 , ahmad fahmi
+
+commit 607077fea7c5ed188dcc24e076f5dfebe4fa879f
+Author: Ahmad Fahmi T0322883 <T0322883@my.ntu.ac.uk>
+Date:   Sat Apr 22 19:04:10 2023 +0000
+
+    file handling v2 , ahmad fahmi
+
+commit 043a3535b28386e2aaf939eb1eeaf87bd744d672
+Author: ntu-user <ntu-user@0b01c9fcc9b4>
+Date:   Sat Apr 22 18:00:27 2023 +0000
+
+    implemented "Edit Profile" and "Delete Profile" Code
+
+commit 032406a5643135ed954b50e61677e725fdd1b7b2
+Author: ntu-user <ntu-user@0b01c9fcc9b4>
+Date:   Sat Apr 22 17:59:07 2023 +0000
+
+    implemented "Edit Profile" and "Delete Profile" Code
+
+commit b6a0c901563c51b24966af05bdcbc58284f4e59a
+Author: Ahmad Fahmi T0322883 <T0322883@my.ntu.ac.uk>
+Date:   Sat Apr 22 16:34:20 2023 +0000
+
+    file handling almost done
+
+commit 012758943e3d5f2851ce2fdbd4aa57f7171f7f2e
+Author: Ahmad Fahmi T0322883 <T0322883@my.ntu.ac.uk>
+Date:   Sat Apr 22 16:33:00 2023 +0000
+
+    file handling almost done , Ahmad Fahmi
+
+commit 70fb525dc28b92acbacb691e2bfd6638bb4c6fc9
+Author: Ahmad Fahmi T0322883 <T0322883@my.ntu.ac.uk>
+Date:   Fri Apr 21 18:07:27 2023 +0000
+
+    Edit Profile almost implemented
+
+commit 13e60dc8cef73f346165be85ebde6edd7805a92d
+Author: Ahmad Fahmi T0322883 <T0322883@my.ntu.ac.uk>
+Date:   Fri Apr 21 17:12:00 2023 +0000
+
+    1st commit with main menu , and terminal implemented , Ahmad Fahmi
