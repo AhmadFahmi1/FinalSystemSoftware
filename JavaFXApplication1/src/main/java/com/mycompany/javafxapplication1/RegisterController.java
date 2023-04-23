@@ -82,7 +82,7 @@ public class RegisterController {
                 displayAlert(Alert.AlertType.INFORMATION, "Registration Successful", "Adding information to the database",
                         "User registration was successful!");
                 String[] credentials = {userTextField.getText(), passPasswordField.getText()};
-                loader.setLocation(getClass().getResource("secondary.fxml"));
+                loader.setLocation(getClass().getResource("primary.fxml"));
                 Parent root = loader.load();
                 Scene scene = new Scene(root);
                 secondaryStage.setScene(scene);

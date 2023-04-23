@@ -1,9 +1,4 @@
 package com.mycompany.javafxapplication1;
-import com.jcraft.jsch.ChannelSftp;
-import com.jcraft.jsch.JSch;
-import com.jcraft.jsch.JSchException;
-import com.jcraft.jsch.Session;
-import com.jcraft.jsch.SftpException;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.ListView;
@@ -21,6 +16,9 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -35,14 +33,17 @@ public class FileHandlingController {
     @FXML
     private Button downloadFileButton;
 
+
+
     private Map<String, String> containerNamesToIpMap = new HashMap<>();
     private List<String> containerIps = new ArrayList<>();
     private FileChooser fileChooser = new FileChooser();
     private Map<String, String> fileNameToLocalPathMap = new HashMap<>();
 
 
-    @FXML
-    public void initialize() throws InterruptedException {
+@FXML
+public void initialize() throws InterruptedException {
+    
         containerNamesToIpMap.put("comp20081-simple3-container", "172.18.0.2");
         containerNamesToIpMap.put("comp20081-simple1-container", "172.18.0.4");
         containerNamesToIpMap.put("comp20081-simple-container", "172.18.0.5");
@@ -82,17 +83,49 @@ private void createNewFile() {
     dialog.setHeaderText("Enter a name for the new file:");
     Optional<String> result = dialog.showAndWait();
 
+    System.out.println("Dialog closed, checking result...");
+
     result.ifPresent(name -> {
         try {
-            // Create a new file with the given name
+            System.out.println("Creating new file: " + name);
             File newFile = new File(System.getProperty("java.io.tmpdir"), name);
             if (newFile.createNewFile()) {
-                // Add the file to the ListView and the fileNameToLocalPathMap
+                System.out.println("File created successfully");
+
                 fileListView.getItems().add(newFile.getName());
                 fileNameToLocalPathMap.put(newFile.getName(), newFile.getAbsolutePath());
 
-                // Open the file for the user to add content
                 openFile(newFile);
+
+                System.out.println("Splitting file into chunks...");
+                List<File> fileChunks = splitFile(newFile);
+                System.out.println("File split into " + fileChunks.size() + " chunks");
+
+                for (int i = 0; i < fileChunks.size(); i++) {
+                    File chunk = fileChunks.get(i);
+                    String containerIp = getContainerIpByIndex(i);
+
+                    System.out.println("Uploading chunk " + (i + 1) + " to container at IP " + containerIp);
+                    uploadChunkToContainer(chunk, containerIp);
+                    System.out.println("Chunk " + (i + 1) + " uploaded");
+                }
+
+                System.out.println("Checking for 'created files' folder...");
+                File createdFilesFolder = new File("/home/ntu-user/Desktop/created_files");
+                if (!createdFilesFolder.exists()) {
+                    if (createdFilesFolder.mkdir()) {
+                        System.out.println("Created 'created files' folder on the desktop");
+                    } else {
+                        System.err.println("Failed to create 'created files' folder on the desktop");
+                    }
+                }
+
+                System.out.println("Copying file to 'created files' folder...");
+                Path sourcePath = newFile.toPath();
+                Path targetPath = createdFilesFolder.toPath().resolve(newFile.getName());
+                Files.copy(sourcePath, targetPath, StandardCopyOption.REPLACE_EXISTING);
+                System.out.println("Copied file to: " + targetPath.toString());
+
             } else {
                 showErrorAlert("Error", "Could not create the new file.");
             }
@@ -101,6 +134,8 @@ private void createNewFile() {
         }
     });
 }
+
+
 
 @FXML
 private void refreshFileList() {
@@ -112,28 +147,36 @@ private void refreshFileList() {
     }
 }
 
-
 @FXML
 private void deleteFile() {
-    String selectedFileName = fileListView.getSelectionModel().getSelectedItem();
+        String selectedFileName = fileListView.getSelectionModel().getSelectedItem();
 
-    if (selectedFileName != null) {
-        // Get the file path from the map
-        String filePath = fileNameToLocalPathMap.get(selectedFileName);
+        if (selectedFileName != null) {
+            // Iterate through the containers to delete the file chunks
+            for (int i = 0; i < containerIps.size(); i++) {
+                String containerIp = getContainerIpByIndex(i);
+                String chunkFileName = selectedFileName + "_chunk" + (i + 1);
 
-        if (filePath != null) {
-            File fileToDelete = new File(filePath);
-            if (fileToDelete.delete()) {
-                fileListView.getItems().remove(selectedFileName);
-                fileNameToLocalPathMap.remove(selectedFileName);
-            } else {
-                showErrorAlert("Error", "Could not delete the file.");
+                // Delete the chunk from the container
+                deleteChunkFromContainer(chunkFileName, containerIp);
             }
-        } else {
-            showErrorAlert("Error", "File path not found for: " + selectedFileName);
+
+            // Remove the file name from the ListView
+            fileListView.getItems().remove(selectedFileName);
+            fileNameToLocalPathMap.remove(selectedFileName);
         }
     }
-}
+
+private void deleteChunkFromContainer(String chunkFileName, String containerIp) {
+        try {
+            ProcessBuilder pb = new ProcessBuilder("ssh", "root@" + containerIp, "rm -f /container/chunks/" + chunkFileName);
+            pb.redirectErrorStream(true);
+            Process process = pb.start();
+            process.waitFor();
+        } catch (IOException | InterruptedException e) {
+            e.printStackTrace();
+        }
+    }
 
 @FXML
 private void uploadFile() {
@@ -168,27 +211,34 @@ private void renameFile() {
         Optional<String> result = dialog.showAndWait();
 
         result.ifPresent(newName -> {
-            // Get the file path from the map
-            String filePath = fileNameToLocalPathMap.get(selectedFileName);
+            // Iterate through the containers to rename the file chunks
+            for (int i = 0; i < containerIps.size(); i++) {
+                String containerIp = getContainerIpByIndex(i);
+                String oldChunkFileName = selectedFileName + "_chunk" + (i + 1);
+                String newChunkFileName = newName + "_chunk" + (i + 1);
 
-            if (filePath != null) {
-                File fileToRename = new File(filePath);
-                File newFile = new File(fileToRename.getParent(), newName);
-                // ...existing renameFile() code...
-                if (fileToRename.renameTo(newFile)) {
-                    fileNameToLocalPathMap.remove(selectedFileName);
-                    fileNameToLocalPathMap.put(newFile.getName(), newFile.getAbsolutePath());
-                    fileListView.getItems().remove(selectedFileName);
-                    fileListView.getItems().add(newFile.getName());
-                } else {
-                    showErrorAlert("Error", "Could not rename the file.");
-                }
-            } else {
-                showErrorAlert("Error", "File path not found for: " + selectedFileName);
+                // Rename the chunk on the container
+                renameChunkInContainer(oldChunkFileName, newChunkFileName, containerIp);
             }
+
+            // Update the ListView
+            fileListView.getItems().remove(selectedFileName);
+            fileListView.getItems().add(newName);
         });
     }
 }
+
+private void renameChunkInContainer(String oldChunkFileName, String newChunkFileName, String containerIp) {
+    try {
+        ProcessBuilder pb = new ProcessBuilder("ssh", "root@" + containerIp, "mv /container/chunks/" + oldChunkFileName + " /container/chunks/" + newChunkFileName);
+        pb.redirectErrorStream(true);
+        Process process = pb.start();
+        process.waitFor();
+    } catch (IOException | InterruptedException e) {
+        e.printStackTrace();
+    }
+}
+
 
 @FXML
 private void moveFile() {
@@ -237,23 +287,63 @@ private void showErrorAlert(String title, String message) {
 
 
 
-
 @FXML
 private void downloadFile() {
+    System.out.println("Download button clicked");
     String selectedFileName = fileListView.getSelectionModel().getSelectedItem();
+    System.out.println("Selected file: " + selectedFileName);
 
     if (selectedFileName != null) {
-        // Get the file path from the map
-        String filePath = fileNameToLocalPathMap.get(selectedFileName);
+        List<File> fileChunks = new ArrayList<>();
+        for (int i = 0; i < containerIps.size(); i++) {
+            String containerIp = getContainerIpByIndex(i);
+            String chunkFileName = selectedFileName + "_chunk" + (i + 1);
 
-        if (filePath != null) {
-            File originalFile = new File(filePath);
-            openFile(originalFile);
-        } else {
-            System.err.println("Original file path not found for: " + selectedFileName);
+            System.out.println("Downloading chunk: " + chunkFileName + " from container: " + containerIp);
+
+            // Download the chunk from the container
+            File chunk = downloadChunkFromContainer(chunkFileName, containerIp);
+            System.out.println("Downloaded chunk: " + chunk.getAbsolutePath());
+            fileChunks.add(chunk);
         }
+
+        try {
+            System.out.println("Merging file chunks");
+            // Merge the chunks to get the original file
+            File mergedFile = mergeChunks(fileChunks);
+            System.out.println("Merged file: " + mergedFile.getAbsolutePath());
+
+            // Create the "downloaded files" folder on the desktop
+//            String userHome = System.getProperty("user.home");
+            File downloadFolder = new File("/home/ntu-user/Desktop/downloaded_files");
+            if (!downloadFolder.exists()) {
+                if (downloadFolder.mkdir()) {
+                    System.out.println("Created 'downloaded files' folder on the desktop");
+                } else {
+                    System.err.println("Failed to create 'downloaded files' folder on the desktop");
+                }
+            }
+
+            // Move the merged file to the "downloaded files" folder
+            Path sourcePath = mergedFile.toPath();
+            Path targetPath = downloadFolder.toPath().resolve(mergedFile.getName());
+            Files.move(sourcePath, targetPath, StandardCopyOption.REPLACE_EXISTING);
+            System.out.println("Moved merged file to: " + targetPath.toString());
+
+            // Add the moved file path to the fileNameToLocalPathMap
+            fileNameToLocalPathMap.put(mergedFile.getName(), targetPath.toString());
+        } catch (IOException e) {
+            System.err.println("Error merging, moving or creating the folder: " + e.getMessage());
+            e.printStackTrace();
+        }
+    } else {
+        System.out.println("No file selected");
     }
 }
+
+
+
+
 
 private File downloadFileFromContainer(String fileName, String containerIp) {
     File localFile = new File(System.getProperty("java.io.tmpdir"), fileName);
@@ -273,7 +363,7 @@ private File downloadFileFromContainer(String fileName, String containerIp) {
 
 
 
-    private List<File> splitFile(File file) throws IOException {
+private List<File> splitFile(File file) throws IOException {
         List<File> fileChunks = new ArrayList<>();
         int chunkSize = (int) file.length() / 4;
         byte[] buffer = new byte[chunkSize];
@@ -295,7 +385,7 @@ private File downloadFileFromContainer(String fileName, String containerIp) {
     }
 
 
-    private String getContainerIpByIndex(int index) {
+private String getContainerIpByIndex(int index) {
         return new ArrayList<>(containerNamesToIpMap.values()).get(index);
     }
 
@@ -323,6 +413,8 @@ private File mergeChunks(List<File> fileChunks) throws IOException {
 
 
 private void openFile(File file) {
+    System.out.println("Opening file: " + file.getName());
+
     if (!Desktop.isDesktopSupported()) {
         System.err.println("Desktop is not supported, cannot open the file.");
         return;
@@ -330,11 +422,14 @@ private void openFile(File file) {
 
     Desktop desktop = Desktop.getDesktop();
     if (file.exists()) {
-        try {
-            desktop.open(file);
-        } catch (IOException e) {
-            System.err.println("Error opening file: " + e.getMessage());
-        }
+        new Thread(() -> {
+            try {
+                desktop.open(file);
+            } catch (IOException e) {
+                System.err.println("Error opening file: " + e.getMessage());
+            }
+        }).start();
+        System.out.println("File opened successfully");
     } else {
         System.err.println("File does not exist.");
     }

@@ -11,17 +11,18 @@
 <AnchorPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.javafxapplication1.FileHandlingController">
    <children>
        
-           <ListView fx:id="fileListView" />
-       
-       
-           <Button fx:id="uploadFileButton" layoutX="14.0" layoutY="361.0" onAction="#uploadFile" text="Upload File" />
-           <Button fx:id="downloadFileButton" layoutX="124.0" layoutY="361.0" onAction="#downloadFile" text="Download File" />
-           <Button fx:id="createFileButton" layoutX="234.0" layoutY="361.0" onAction="#createNewFile" text="Create New File" />
-           <Button fx:id="deleteFileButton" layoutX="344.0" layoutY="361.0" onAction="#deleteFile" text="Delete File" />
-           <Button fx:id="renameFileButton" layoutX="454.0" layoutY="361.0" onAction="#renameFile" text="Rename File" />
-           <Button fx:id="moveFileButton" layoutX="564.0" layoutY="361.0" onAction="#moveFile" text="Move File" />
-           <Button fx:id="copyFileButton" layoutX="674.0" layoutY="361.0" onAction="#copyFile" text="Copy File" />
-           <Button fx:id="refreshButton" layoutX="784.0" layoutY="361.0" onAction="#refreshFileList" text="Refresh" />
-   </children>
-    
+              <ListView fx:id="fileListView" AnchorPane.bottomAnchor="45.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+   
+   <HBox spacing="10.0" AnchorPane.bottomAnchor="5.0" AnchorPane.leftAnchor="5.0" AnchorPane.rightAnchor="5.0">
+       <Button fx:id="uploadFileButton" onAction="#uploadFile" text="Upload File" />
+       <Button fx:id="downloadFileButton" onAction="#downloadFile" text="Download File" />
+       <Button fx:id="createFileButton" onAction="#createNewFile" text="Create New File" />
+       <Button fx:id="deleteFileButton" onAction="#deleteFile" text="Delete File" />
+       <Button fx:id="renameFileButton" onAction="#renameFile" text="Rename File" />
+       <Button fx:id="moveFileButton" onAction="#moveFile" text="Move File" />
+       <Button fx:id="copyFileButton" onAction="#copyFile" text="Copy File" />
+       <Button fx:id="refreshButton" onAction="#refreshFileList" text="Refresh" />
+   </HBox>
+   
+</children>
 </AnchorPane>
